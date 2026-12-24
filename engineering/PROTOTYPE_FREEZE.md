@@ -1,3 +1,5 @@
+> **Superseded by [P2 internal controller](P2/README.md).** Use P2 for procurement. P1 is retained for comparison only.
+
 # VCF125 Lab · Prototype architecture freeze P1 · 24 December 2026
 
 **Decision D18. One professionally integrated, pressure-capable module build. No bespoke PCB order.** This supersedes the earlier platform comparisons for prototype procurement. Frozen at functional architecture level only. No installation or manufacture release. Changes to the functional scope require recording the evidence, change, price impact and validation affected.

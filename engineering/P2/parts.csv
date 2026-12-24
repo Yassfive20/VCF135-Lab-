@@ -1,0 +1,18 @@
+ID,Quantity per kit,Item,Reference,Responsible,Decision,Price EUR,Price basis,Release dependency
+P01,1,Pressure transducer,Sensata 116CP31-M16S3-50,Integrator,Selected mandatory,25.92,DigiKey FR display before checkout tax verification,Water contact approval and temperature and sensor boss
+P02,1,Keyed 3-wire sensor lead,RAST 2.5 three pole preterminated,Integrator,Hold,,,Verify mating key latch orientation and cable route
+H01,1,Three-port adjustable OPV,D.R. Trading U703,Integrator,Preferred replacement,28.50,VAT included,Verify OEM relief role EP5 outlet pressure line return and available space
+H02,1,Pressure takeoff,G1/4 female sensor port with matching sealing land and two OEM line ends,Integrator,Hold,,,Measure both high pressure line ends and approve rated food contact materials
+H03,1 set,Pressure hose seals clips and retention,Match original VCF125 revision,Integrator,Hold,,,Pressure proof temperature bend radius retention and original seat
+H04,1 set,Bypass return assembly,4x7 or 5x8 mm silicone per U703 supplier return only,Integrator,Hold,,,Match machine return end and verify backpressure and heat
+H05,1,Sensor support and strain relief,Chassis supported,Integrator,Hold,,,No cantilevered sensor or tee on EP5 plastic port
+E01,1,Assembled internal Wi-Fi controller,VCF125 P2,JLCPCB,Hold,,,No fabrication package until review
+E02,1,External antenna connector MCU,ESP32-C3-MINI-1U-N4 / C2911374,JLCPCB,Selected onboard,,,Included in E01
+E03,1,Pressure ADC,TI ADS1115IDGSR / C37593,JLCPCB,Selected onboard,,,Included in E01
+E04,1 set,5 V input protection sensor rail 3V3 supply USB programming and reset,Board circuit,JLCPCB,Hold,,,Included in E01 pending power and thermal review
+E05,1 set,Isolated sensing bounded gate drive switching and independent protection,Board circuit,JLCPCB,Hold,,,Included in E01 pending waveform and safety review
+E06,1,2.4 GHz antenna and matched coax,Module-approved antenna,Integrator,Hold,,,Confirm connector gain cable and RF performance inside closed machine
+E07,1,Protected board housing and mounting,Insulating enclosure,Integrator,Hold,,,Measure dry envelope thermal environment creepage and strain relief
+E08,1,Reversible pump interposer,OEM matching keyed terminated harness,Integrator,Hold,,,Confirm tabs terminals insulation boots current and temperature
+E09,1,External regulated USB adapter and retained 5 V lead,Certified isolated supply,Integrator,Hold,,,Verify current margin cable egress and closed case
+T01,1 service,Assembly programming pressure calibration and electrical safety acceptance,Qualified integrator,Integrator,Quote separately,,,Include baseline leak repair if needed
