@@ -1,0 +1,13 @@
+ID,Part,Known,Missing for approval,State
+F1,Machine,VCF125 target,full suffix and build date and board revision,HOLD
+F2,Pump,original retained,label diode protector orientation terminal geometry current and envelope,HOLD
+F3,Interposer,retain originals,mating series key pitch contacts insulation locking pull test and protection routing,HOLD
+F4,Enclosure,external SELV target 100x65x35 mm,antenna USB bend relief splash temperature and fastening,HOLD
+F5,Internal module,option C only,available XYZ incl service sweep hot surfaces hoses vibration and isolation distances,HOLD
+H01,Lelit MC097,candidate from BOM.csv,confirm both thread forms seats flow curve discharge envelope and relief role,HOLD
+H02,H702,candidate from BOM.csv,branch return barb and room plus ratings,HOLD
+H03,VBM kit,candidate from BOM.csv,pump compatibility projection and service removal,HOLD
+H04,Pressure hose,retain OEM,ID OD length working and proof pressure at temperature ferrules clips seals bend radius potable declaration,HOLD
+H05,Return,route unknown,barb retention backpressure heat material and destination,HOLD
+H06,Pressure port,optional absent,proof temperature media seals dead volume isolation and calibration,HOLD
+H07,Group seal,reported concern,correct basket seating and leak-free baseline,HOLD

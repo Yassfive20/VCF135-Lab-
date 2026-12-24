@@ -1,0 +1,6 @@
+Ref,Qty,Part or specification,Footprint,Use
+R1,1,RC0805FR-0712KL,0805,12k nominal 1 percent candidate
+R2 R3,2,RC0805FR-0710KL,0805,10k nominal 1 percent candidate
+C1,1,CC0805KRX7R9BB104,0805,100n nominal candidate
+J1 J2,2,unassigned,1x08 vertical 2.54 mm,fixture only
+External,1,Seeed 113991054,off board,USB XIAO ESP32C3
