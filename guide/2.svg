@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550">
+<rect x="0" y="0" width="960" height="550" rx="4" fill="#f1f6f7"/>
+<text x="32" y="50" font-family="DejaVu Sans,sans-serif" font-size="29" fill="#17334a">02    Connect the USB data cable</text>
+<rect x="89" y="100" width="202" height="341" rx="12" fill="#192733"/>
+<circle cx="102" cy="114" r="7" fill="#adb9bc"/>
+<circle cx="102" cy="114" r="4" fill="#40505d"/>
+<circle cx="102" cy="426" r="7" fill="#adb9bc"/>
+<circle cx="102" cy="426" r="4" fill="#40505d"/>
+<circle cx="278" cy="114" r="7" fill="#adb9bc"/>
+<circle cx="278" cy="114" r="4" fill="#40505d"/>
+<circle cx="278" cy="426" r="7" fill="#adb9bc"/>
+<circle cx="278" cy="426" r="4" fill="#40505d"/>
+<rect x="136" y="101" width="108" height="52" rx="4" fill="#154b46"/>
+<path d="M143 143v-32h12v24h13v-24h13v24h13v-24h13v24h13v-24h17v32" stroke="#efc66c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="130" y="154" width="120" height="128" rx="4" fill="#bccad1"/>
+<text x="150" y="220" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#17334a">ESP32</text>
+<rect x="171" y="317" width="38" height="43" rx="4" fill="#080e13"/>
+<rect x="126" y="386" width="27" height="24" rx="4" fill="#aaa"/>
+<circle cx="139" cy="398" r="8" fill="#111"/>
+<rect x="227" y="386" width="27" height="24" rx="4" fill="#aaa"/>
+<circle cx="240" cy="398" r="8" fill="#111"/>
+<rect x="164" y="402" width="52" height="44" rx="4" fill="#c6cfd3"/>
+<rect x="168" y="438" width="44" height="7" rx="4" fill="#192733"/>
+<circle cx="100" cy="130" r="5" fill="#efc66c"/>
+<text x="107" y="133" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">EN</text>
+<circle cx="100" cy="150" r="5" fill="#efc66c"/>
+<text x="107" y="153" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">VP</text>
+<circle cx="100" cy="170" r="5" fill="#efc66c"/>
+<text x="107" y="173" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">VN</text>
+<circle cx="100" cy="190" r="5" fill="#efc66c"/>
+<text x="107" y="193" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">34</text>
+<circle cx="100" cy="210" r="5" fill="#efc66c"/>
+<text x="107" y="213" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">35</text>
+<circle cx="100" cy="230" r="5" fill="#efc66c"/>
+<text x="107" y="233" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">32</text>
+<circle cx="100" cy="250" r="5" fill="#efc66c"/>
+<text x="107" y="253" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">33</text>
+<circle cx="100" cy="270" r="5" fill="#efc66c"/>
+<text x="107" y="273" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">25</text>
+<circle cx="100" cy="290" r="5" fill="#efc66c"/>
+<text x="107" y="293" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">26</text>
+<circle cx="100" cy="310" r="5" fill="#efc66c"/>
+<text x="107" y="313" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">27</text>
+<circle cx="100" cy="330" r="5" fill="#efc66c"/>
+<text x="107" y="333" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">14</text>
+<circle cx="100" cy="350" r="5" fill="#efc66c"/>
+<text x="107" y="353" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">12</text>
+<circle cx="100" cy="370" r="5" fill="#efc66c"/>
+<text x="107" y="373" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">13</text>
+<circle cx="100" cy="390" r="5" fill="#efc66c"/>
+<text x="107" y="393" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">GND</text>
+<circle cx="100" cy="410" r="5" fill="#efc66c"/>
+<text x="107" y="413" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">VIN</text>
+<circle cx="280" cy="130" r="5" fill="#efc66c"/>
+<text x="250" y="133" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">23</text>
+<circle cx="280" cy="150" r="5" fill="#efc66c"/>
+<text x="250" y="153" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">22</text>
+<circle cx="280" cy="170" r="5" fill="#efc66c"/>
+<text x="250" y="173" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">TX</text>
+<circle cx="280" cy="190" r="5" fill="#efc66c"/>
+<text x="250" y="193" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">RX</text>
+<circle cx="280" cy="210" r="5" fill="#efc66c"/>
+<text x="250" y="213" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">21</text>
+<circle cx="280" cy="230" r="5" fill="#efc66c"/>
+<text x="250" y="233" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">19</text>
+<circle cx="280" cy="250" r="5" fill="#efc66c"/>
+<text x="250" y="253" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">18</text>
+<circle cx="280" cy="270" r="5" fill="#efc66c"/>
+<text x="250" y="273" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">5</text>
+<circle cx="280" cy="290" r="5" fill="#efc66c"/>
+<text x="250" y="293" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">TX2</text>
+<circle cx="280" cy="310" r="5" fill="#efc66c"/>
+<text x="250" y="313" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">RX2</text>
+<circle cx="280" cy="330" r="5" fill="#efc66c"/>
+<text x="250" y="333" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">4</text>
+<circle cx="280" cy="350" r="5" fill="#efc66c"/>
+<text x="250" y="353" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">2</text>
+<circle cx="280" cy="370" r="5" fill="#efc66c"/>
+<text x="250" y="373" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">15</text>
+<circle cx="280" cy="390" r="5" fill="#efc66c"/>
+<text x="250" y="393" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">GND</text>
+<circle cx="280" cy="410" r="5" fill="#efc66c"/>
+<text x="250" y="413" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#fff">3V3</text>
+<path d="M190 510V520H470Q505 520 505 485V293Q505 257 541 257H617" stroke="#192733" stroke-width="13" fill="none" stroke-linecap="round"/>
+<rect x="166" y="474" width="48" height="40" rx="4" fill="#192733"/>
+<rect x="173" y="454" width="34" height="21" rx="6" fill="#9babb4"/>
+<rect x="607" y="232" width="69" height="50" rx="4" fill="#192733"/>
+<rect x="676" y="237" width="53" height="40" rx="4" fill="#9babb4"/>
+<rect x="704" y="244" width="9" height="7" rx="0" fill="#192733"/>
+<rect x="704" y="263" width="9" height="7" rx="0" fill="#192733"/>
+<rect x="785" y="158" width="149" height="191" rx="13" fill="#afbec5"/>
+<rect x="786" y="230" width="18" height="54" rx="4" fill="#192733"/>
+<path d="M740 257h36m-9 -9l9 9 -9 9" stroke="#007c70" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="805" y="203" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#17334a">Computer</text>
+<text x="613" y="215" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#17334a">USB-A</text>
+<text x="228" y="486" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#17334a">USB-C</text>
+<text x="410" y="110" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#007c70">Use one power source</text>
+<text x="410" y="147" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#17334a">Base omitted for clarity</text>
+<text x="550" y="408" font-family="DejaVu Sans,sans-serif" font-size="24" fill="#17334a">No leads to the machine</text>
+</svg>

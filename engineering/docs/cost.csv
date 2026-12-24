@@ -1,7 +1,0 @@
-route,quantity,switch_each,pcba_batch,shipping_batch,other_each,test_rework_each,VAT_batch,gross_batch,gross_each
-A external SSR,2,30.50,27.79,25.00,52.34,19.67,51.56,309.37,154.69
-A external SSR,5,30.50,29.90,25.00,52.34,18.88,112.70,676.21,135.24
-B external custom,2,3.50,33.90,25.00,54.34,17.48,41.91,251.44,125.72
-B external custom,5,3.50,36.44,25.00,54.34,16.51,86.64,519.83,103.97
-C internal custom,2,3.50,55.57,25.00,56.34,18.76,47.55,285.33,142.66
-C internal custom,5,3.50,59.80,25.00,56.34,17.18,93.98,563.87,112.77

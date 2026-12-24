@@ -60,7 +60,4 @@ public:
   }
   void missingClock(){state=Fault;duty=0;}
 };
-// Millivolts after 12k/10k divider. Hypothetical 0.5–4.5 V test source.
-// Plausibility only; neither calibrated pressure nor sensor detection.
-inline bool plausible(bool fitted,int mv){return fitted && mv>=200 && mv<=2100;}
 }

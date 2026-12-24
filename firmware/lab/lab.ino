@@ -1,5 +1,5 @@
 #include <Arduino.h>
-// Arduino ESP32, XIAO ESP32C3. Isolated software demonstrator only.
+// Arduino ESP32, Joy-IT ESP32 USB-C bench target. Isolated software demonstrator only.
 // Serial 'b' simulates physical brew, 'x' simulates release. No GPIO writes.
 #include <WiFi.h>
 #include <WebServer.h>
@@ -11,9 +11,6 @@ WebServer web(80);
 Engine engine;
 Recipe pending{{{150,40},{600,80},{300,50}}};
 char key[17];
-constexpr bool pressureFixture=false, flowFixture=false;
-volatile uint32_t edges=0;
-void ARDUINO_ISR_ATTR countEdge(){edges=edges+1;}
 bool held=false;
 uint32_t lastTick;
 void changeRecipe(){
@@ -37,14 +34,7 @@ void changeRecipe(){
 }
 void statusPage(){
   const char* names[]={"Locked","Idle","Factory","Profile","Complete","Fault"};
-  String raw;
-  if(pressureFixture){
-    int mv=analogReadMilliVolts(4);
-    if(plausible(true,mv)) raw+=String(" / ADC mV ")+mv;
-    else raw+=" / ADC out of range";
-  }
-  if(flowFixture)raw+=String(" / raw edges ")+uint32_t(edges);
-  String json=String("{\"status\":\"")+names[engine.state]+" / "+engine.duty+"% / "+engine.issued+" requests in "+engine.elapsed+" cycles"+raw+"\",\"values\":[";
+  String json=String("{\"status\":\"")+names[engine.state]+" / "+engine.duty+"% / "+engine.issued+" requests in "+engine.elapsed+" cycles"+"\",\"values\":[";
   for(int i=0;i<3;i++){
     if(i)json+=",";
     json+=String(pending.step[i].cycles/50)+","+pending.step[i].percent;
@@ -54,7 +44,6 @@ void statusPage(){
 }
 void setup(){
   Serial.begin(115200);
-  if(flowFixture){pinMode(6,INPUT_PULLUP);attachInterrupt(6,countEdge,RISING);}
   WiFi.mode(WIFI_AP);
 
   snprintf(key,sizeof(key),"%08lx%08lx",(unsigned long)esp_random(),(unsigned long)esp_random());

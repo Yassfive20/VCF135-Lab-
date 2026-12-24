@@ -35,6 +35,5 @@ int main(){
   assert(!e.tick(13,run,r));
   e.tick(0,off,r);r.step[2].percent=101;assert(!e.tick(20,run,r));
   r.step[2]={0,10};assert(!r.valid());r.step[2]={3000,10};assert(!r.valid());
-  assert(!plausible(false,900)&&!plausible(true,0)&&!plausible(true,2500)&&plausible(true,900));
-  puts("PASS 101 densities, immutable recipe, zero, termination, interlocks, timing, rollover, bounds, ADC");
+  puts("PASS 101 densities, immutable recipe, zero, termination, interlocks, timing, rollover, bounds");
 }
