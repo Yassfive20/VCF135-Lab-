@@ -1,4 +1,6 @@
-# P2 • Internal pressure-profiling controller • D19
+# P2.1 • Integrated antenna and drinking-water review • D20
+
+**Procurement hold.** The previous 116CP sensor is withdrawn. See [hydraulic and harness drawing](interfaces.md). All older price totals that included 116CP are obsolete.
 
 Supersedes P1 and D17–18 for architecture and sourcing. The user values a permanent professional installation and accepts a potential €80 hardware premium for integration. It is not approval to spend. No order, manufacturing release or installation authorization.
 
@@ -8,7 +10,7 @@ Supersedes P1 and D17–18 for architecture and sourcing. The user values a perm
 
 ## Board partition
 
-- [ESP32-C3-MINI-1U-N4](https://jlcpcb.com/partdetail/3191061-ESP32_C3_MINI_1UN4/C2911374) with antenna via coax under a verified RF-transparent area. Measure radio performance with housing closed. Device runs local profiles independent of network. Factory stop overrides every request.
+- [ESP32-C3-MINI-1-N4X](https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf) with PCB antenna. No separate coax or visible antenna. Confirm casing clearance and RF test. Use local Wi-Fi.
 - [ADS1115IDGSR](https://jlcpcb.com/partdetail/TexasInstruments-ADS1115IDGSR/C37593) on the board reads pressure and sensor excitation through matched attenuation networks. Use the same input range and verify input limits, sensor loading, filtering, settling, noise and radio interference. The channels are sequential. Reject stale or unstable pairs. The [nominal decoder](pressure.hpp) assumes equal scales, verified excitation and settled conversions. The 5 V output span 0.5–4.5 V implies 0.25 V/bar. At 9 bar expect 2.75 V before conditioning. Calibrate to an independent reference at the tap. Sensor error ±1.5% of supply typical corresponds to about ±0.30 bar before ADC, thermal and reference error. The ideal decoder rejects ratios outside nominal span, so validate offset tolerance and zero handling before integration. Host tests cover 697 ideal points and six invalid inputs. No machine-control integration yet.
 - Isolated timing, bounded modulation, current diagnostics and independent inhibition require measured waveform and qualified fault review. Keep full-cycle density control as baseline. No modulation if mode classification unresolved. No automatic probe strokes. Timed control remains a separate mode, never a silent fallback after sensor failure.
 
@@ -18,10 +20,10 @@ Preferred functional arrangement subject to tracing actual routing: EP5 outlet �
 
 - [EP5 catalogue example](https://www.espresso.co.nz/parts-care/ulka-ep5-espresso-machine-vibration-pump-out-1-8-bspf-in-6mm-48w-50hz-230v/) lists 1/8 BSP female. Match actual pump variant, straight/taper thread, engagement depth, seat and seal. Reject mismatch or side loads on plastic. Do not force a nominal thread match.
 - [U703](https://www.drtradingshop.nl/en_GB/a-66162650/spare-parts-isomac-e61/adjustable-over-pressure-valve-pump/) is a three-port adjustable bypass kit sold as loose parts. 1/8 BSP male inlet, 1/8 BSP female through outlet and hose return. Axial length 44 mm including thread, height 65 mm. Measure real installed projection, width, rotational clearance, service access, downstream fitting length, tubing bend and hot clearances. Professional assembly and calibration required. Keep OEM three-port valve if suitable and adjustable. U703 replaces MC097 as preferred replacement, pending confirmation of ratings and dynamic bypass capacity.
-- [116CP31-M16S3-50](https://www.sensata.com/sites/default/files/a/sensata-116cp-126cp-series-pressure-sensor-datasheet.pdf), pages 2 and 4. G1/4 sensor requires a matching female sealing boss. Do not consume the return as a sensor port. Verify cold-side placement remains within 2–90 °C through steam and heat soak. Confirm water-contact compliance, actual pressure transients, connector and seal. Use a supported tap or approved existing measuring port, without hanging extra mass off the pump. The transducer is required even if its mounting arrangement must be redesigned.
+- [Sensata 126CP](https://www.sensata.com/sites/default/files/a/sensata-116cp%20series-pressure%20sensor-datasheet.pdf) drinking-water option only. See interface drawing for supplier confirmation and sensor lead.
 
 ## Release and price
 
-[DigiKey listing](https://www.digikey.fr/fr/products/detail/sensata-technologies/116CP31-M16S3-50/9698033) displayed €25.92. U703 €28.50 gross. If 20% VAT is added to the sensor, both together are €59.60 before freight. These exclude pressure tap, wiring, assembly, housing, antenna, safety tests and PCBA. Under €200 that leaves €140.40 for everything else. Previous board estimates and old EDA drawings are not P2 prices or designs.
+Water-contact approval and fit pending for U703 and every wetted component. No approved purchase list or revised total until these are resolved.
 
 Before layout obtain measured mechanical envelope, OEM mating parts and synchronized drive captures from a professional donor. Verify thermal, RF, electrical, hydraulic and protection requirements. Complete schematic, exact BOM, independent review, routed layout and manufacturing checks. Quote the actual Gerbers, drills, BOM and CPL with France delivery. Obtain separate installation and calibration pricing. Preserve [P1 comparison tests](../PROTOTYPE_FREEZE.md) and [validation plan](../docs/validation.md). Stop if the internal enclosure cannot be safely accommodated.
