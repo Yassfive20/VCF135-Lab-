@@ -1,17 +1,11 @@
 Group,Qty,Item,Reference,Price,Currency,Basis,Link
 Bench,1,Joy-IT NodeMCU ESP32 USB-C,39126,14.30,EUR,TTC,https://www.gotronic.fr/art-module-nodemcu-esp32-usb-c-47499.htm
 Bench,1,Joy-IT SBC-ESP-BO1 terminal base,39793,7.80,EUR,TTC,https://www.gotronic.fr/art-platine-bornier-esp32-50088.htm
-Bench,1,DFRobot Gravity DFR1184 dual 0-10 V input with cable,39265,15.50,EUR,TTC,https://www.gotronic.fr/art-conv--adc-0-10v-15-bit-grav--48249.htm
 Reuse or buy,1,USB-A to C 1m data cable,49204,4.30,EUR,TTC,https://www.gotronic.fr/art-cordon-1-m-usbc-1m-33654.htm
 Reuse or buy,1,SMÅHAGEL USB-A supply,605.391.77,4.99,EUR,TTC,https://www.ikea.com/fr/fr/p/smahagel-chargeur-usb-3-ports-blanc-60539177/
-Conditional,1,Gravity to male pins if bundled lead does not fit,FIT0898 37721,8.30,EUR,TTC pack of 10,https://www.gotronic.fr/art-10-cables-30-cm-gravity-4-cts-males-fit0898-35171.htm
 Dry enclosure candidate,1,G422 ABS for external LV only,11714,13.95,EUR,TTC check gland and board clearance first,https://www.gotronic.fr/art-boitier-abs-g422-6616.htm
 Technician hold,1,8A Standard phase control module with Z-C and DIM,RBDimmer Standard single channel,3.49,USD,Displayed before tax and freight. No EP5 approval,https://www.rbdimmer.com/fr/shop/ac-dimmers-1/ac-dimmer-module-8a-1-channel-33v5v-logic-ac-400v-8a-4
-Technician hold,1,Mandatory potable pressure sensor 5V 16bar,Sensata 126CP31-M16S3-50 configuration request,,,Require written model and potable approval,https://www.sensata.com/sites/default/files/a/sensata-116cp%20series-pressure%20sensor-datasheet.pdf
-Technician hold,1,Three-port OPV only if needed,U703,28.50,EUR,TTC require wetted and fit evidence,https://www.drtradingshop.nl/en_GB/a-66162650/spare-parts-isomac-e61/adjustable-over-pressure-valve-pump/
-Fabricate to measurement,1,Low-voltage pressure cable,Sensor keyed RAST 2.5 to protected supply and ADC,,,Confirm connector and contact drawing first,
+Deferred,0,Three-port OPV only if needed,U703,28.50,EUR,TTC require wetted and fit evidence,https://www.drtradingshop.nl/en_GB/a-66162650/spare-parts-isomac-e61/adjustable-over-pressure-valve-pump/
 Fabricate to measurement,1,Low-voltage interface cable,Keyed locking cable with strain relief,,,Keep within verified isolated low voltage domain,
 Fabricate to measurement,1,Internal switch kit and interposer,OEM matching leads enclosure protection inhibition and mounting,,,Engineer qualification required,
-Fabricate to measurement,1,Protected sensor excitation,Regulated 5 V USB derived lead with reference monitoring,,,No assumed 5 V output on VIN,
-Fabricate to measurement,1,Pressure tap and service kit,Approved matching tee seals hose support return and retention,,,Measure original fittings before ordering,
 Fabricate to measurement,1,Box mounting kit,Insulating standoffs screws glands and keyed disconnects,,,Size to actual cables and enclosure,
