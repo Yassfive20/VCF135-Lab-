@@ -1,0 +1,9 @@
+# D14 · One-unit prototype · 2026-12-24
+
+Supersedes D09 as immediate build priority and M3's unidentified pump family. Owner identifies ULKA EP5 230 V. [CEME catalogue p103](https://files.cemegroup.com/uploads/Cat%20Ceme%20Ulka.pdf#page=103) lists 50 Hz and 48 W for this version. [EP5 data sheet](https://zagatto.com/files/modules/part_1/1028/ulka-ep5-6490.pdf) describes the integrated diode. Factory command waveform and load detection remain unresolved.
+
+Defer dedicated PCB and architecture selection. Evaluate one preassembled USB ESP32 plus one commercial switching module in a professionally protected test setup. No added pump supply, separate dimmer plus SSR, sensor, scale or valve change for the first test. Keep factory power and termination. Do not connect the passive bench adapter to the appliance.
+
+Indicative gross component screen only: Seeed 113991054 €5.21 (r0.6 price plus assumed 20% VAT), [generic dimmer listing](https://smartfactory24.com/en/products/ac-licht-lampe-und-motor-dimmer-modul-1-kanal-3-3-v-5v-logic-ac-50-60h-220v) €14.99, total €20.20. The listing says 220 V and does not qualify this half-wave load. Price benchmark only. No approved module. Adding legacy allowances €8–18 for box and harness and €5–10 for USB gives €33.20–48.20 excluding freight, sensing, protection, technician and test. No quote. Existing batch model remains historical.
+
+First decision: can an off-the-shelf module reliably pass and suppress whole strokes with the OEM output, including zero and stop? Require voltage and inductive half-wave suitability, isolated control and independent factory authorization. Test professionally with measured current and delivered water, compare stock and stepped duty under repeatable restriction. Reject unexpected strokes, failed factory stop, thermal or volumetric faults. Firmware remains simulation only. Revisit integrated packaging after proof of behavior. No release or purchase.
