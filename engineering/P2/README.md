@@ -1,3 +1,5 @@
+> Superseded by [P3 external USB controller](../P3/README.md). Historical design only.
+
 # P2.1 • Integrated antenna and drinking-water review • D20
 
 **Procurement hold.** The previous 116CP sensor is withdrawn. See [hydraulic and harness drawing](interfaces.md). All older price totals that included 116CP are obsolete.
