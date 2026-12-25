@@ -1,0 +1,315 @@
+{
+ "case_mm": {
+  "width": 207,
+  "depth": 345,
+  "depth_with_tank": 428,
+  "height": 335
+ },
+ "clashes": [],
+ "closer_than_6mm": [
+  [
+   0,
+   "group body",
+   "basket and handle ring"
+  ],
+  [
+   0,
+   "piston belt housing",
+   "piston screw housing"
+  ],
+  [
+   0,
+   "piston screw housing",
+   "piston cylinder"
+  ],
+  [
+   1,
+   "piston cylinder",
+   "piston valve block"
+  ],
+  [
+   2,
+   "group body",
+   "group valve block"
+  ],
+  [
+   2,
+   "piston belt housing",
+   "piston motor"
+  ]
+ ],
+ "outside_case": [],
+ "water_per_drink_ml": {
+  "cylinder": 114.03981332530947,
+  "space above coffee (2 mm)": 5.3756577293738355,
+  "kept by 18 g of coffee": 21.599999999999998,
+  "in the cup": 40,
+  "one espresso": 66.97565772937384,
+  "steam for 180 ml milk": 15.768194070080863
+ },
+ "suction": {
+  "refill_ml_s": 12,
+  "refill_full_s": 9.503317777109123,
+  "refill_after_espresso_s": 5.581304810781153,
+  "pipe_loss_kPa": 0.3554446176806517,
+  "one_way_valve_kPa": 3.0,
+  "lift_when_tank_nearly_empty_kPa": 1.88352,
+  "available_kPa": 97.7,
+  "needed_kPa": 5.238964617680652,
+  "extra_motor_force_N": 7.966007293576038
+ },
+ "distance_costs": {
+  "pipe_mm": 520.0,
+  "loss_brewing_2ml_s_kPa": 0.18451886274850945,
+  "loss_filling_8ml_s_kPa": 1.4758233518557204,
+  "brew_pressure_kPa": 600,
+  "water_squeeze_at_6bar_ml": 0.05949851398835824
+ },
+ "drive": {
+  "force_N_9bar": 1368.4777599037138,
+  "motor_Nm_9bar_2to1": 0.6368421052631579,
+  "motor_rpm_fill_8ml_s": 126.27169038695828,
+  "motor_rpm_refill": 189.40753558043744,
+  "piston_mm_per_s_brewing": 1.3153301081974822
+ },
+ "piston_places": {
+  "length_mm": 291,
+  "upright above the coffee: machine height": 561,
+  "flat under the roof: machine height": 375,
+  "upright behind (chosen): machine height": 335
+ },
+ "tank_litres": 2.98849,
+ "milk_drinks_per_tank": 23.347578125000002,
+ "tank_full_kg": 3.68849,
+ "old_tank_litres": 1.75,
+ "stability": {
+  "mass_empty_kg": 13.420000000000002,
+  "centre_from_front_mm": 209.1810730253353,
+  "handle_push_down_to_tip_N": 196.6459776923077,
+  "sideways_push_to_slide_N_rubber_feet": 105.32016000000003
+ },
+ "cup_height_mm": 130,
+ "coldest_to_hottest_mm": {
+  "piston to steam block": 30.0,
+  "power box to steam block": 88
+ },
+ "parts": {
+  "water tank": {
+   "shape": "box",
+   "mm": [
+    -70,
+    348,
+    110,
+    133,
+    428,
+    325
+   ],
+   "group": "water",
+   "kg": 0.7,
+   "note": "hangs on the back, lifts 15 mm off a self-closing valve"
+  },
+  "piston belt housing": {
+   "shape": "box",
+   "mm": [
+    -68,
+    204,
+    34,
+    -8,
+    330,
+    60
+   ],
+   "group": "piston",
+   "kg": 0.35,
+   "note": "2:1 toothed belt"
+  },
+  "piston motor": {
+   "shape": "box",
+   "mm": [
+    -66.5,
+    272,
+    62,
+    -9.5,
+    329,
+    138
+   ],
+   "group": "piston",
+   "kg": 1.1,
+   "note": "NEMA 23 frame, stands beside the cylinder, not under it"
+  },
+  "piston screw housing": {
+   "shape": "cyl",
+   "mm": [
+    -38,
+    235,
+    60,
+    195,
+    56
+   ],
+   "group": "piston",
+   "kg": 0.75,
+   "note": "ball screw 5 mm lead, nut and hollow rod, weep hole above the bearing"
+  },
+  "piston cylinder": {
+   "shape": "cyl",
+   "mm": [
+    -38,
+    235,
+    195,
+    292,
+    60
+   ],
+   "group": "piston",
+   "kg": 0.7,
+   "note": "bore 44, stroke 75, outlet at the top so air leaves first"
+  },
+  "piston valve block": {
+   "shape": "box",
+   "mm": [
+    -68,
+    208,
+    293,
+    -8,
+    262,
+    325
+   ],
+   "group": "piston",
+   "kg": 0.3,
+   "note": "one-way inlet from the tank, valve to coffee, valve to steam"
+  },
+  "hot water can": {
+   "shape": "cyl",
+   "mm": [
+    32,
+    180,
+    244,
+    318,
+    62
+   ],
+   "group": "heat",
+   "kg": 0.45,
+   "note": "95 ml, cold in at the bottom, hot out at the top"
+  },
+  "trim heater": {
+   "shape": "cyl",
+   "mm": [
+    84,
+    166,
+    250,
+    316,
+    26
+   ],
+   "group": "heat",
+   "kg": 0.15,
+   "note": "350 W, last correction before the coffee"
+  },
+  "group body": {
+   "shape": "cyl",
+   "mm": [
+    32,
+    95,
+    214,
+    260,
+    92
+   ],
+   "group": "group",
+   "kg": 1.1,
+   "note": "heated, equalising plate and contact screen inside"
+  },
+  "group valve block": {
+   "shape": "box",
+   "mm": [
+    4,
+    66,
+    262,
+    60,
+    124,
+    300
+   ],
+   "group": "group",
+   "kg": 0.35,
+   "note": "pressure sensor, relief valve, drain and air valve"
+  },
+  "steam block": {
+   "shape": "box",
+   "mm": [
+    22,
+    222,
+    206,
+    131,
+    332,
+    322
+   ],
+   "group": "steam",
+   "kg": 1.55,
+   "note": "1 kg aluminium in 20 mm insulation"
+  },
+  "steam air pump": {
+   "shape": "box",
+   "mm": [
+    22,
+    224,
+    140,
+    90,
+    270,
+    182
+   ],
+   "group": "steam",
+   "kg": 0.15,
+   "note": "air for milk foam"
+  },
+  "power box": {
+   "shape": "box",
+   "mm": [
+    22,
+    215,
+    18,
+    131,
+    332,
+    118
+   ],
+   "group": "power",
+   "kg": 1.0,
+   "note": "24 V supply, heater switches, controller. Closed, all mains wiring inside"
+  },
+  "scale and drip tray": {
+   "shape": "box",
+   "mm": [
+    -66,
+    6,
+    14,
+    130,
+    178,
+    60
+   ],
+   "group": "tray",
+   "kg": 0.9,
+   "note": "load cells under the tray"
+  },
+  "steam wand": {
+   "shape": "cyl",
+   "mm": [
+    120,
+    48,
+    86,
+    236,
+    10
+   ],
+   "group": "steam",
+   "kg": 0.12,
+   "note": "outside the case, right of the cup"
+  },
+  "basket and handle ring": {
+   "shape": "cyl",
+   "mm": [
+    32,
+    95,
+    190,
+    214,
+    70
+   ],
+   "group": "group",
+   "kg": 0.55,
+   "note": "58 mm, bottomless"
+  }
+ }
+}
