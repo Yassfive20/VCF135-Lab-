@@ -1,0 +1,281 @@
+{
+ "squeeze_flow_at_6bar": {
+  "0bar": {
+   "flow": 1.78125,
+   "change_pct": 0.0,
+   "force_N": 0.0
+  },
+  "0.5bar": {
+   "flow": 1.5187355324074074,
+   "change_pct": -14.737654320987648,
+   "force_N": 134.3914432343459
+  },
+  "1bar": {
+   "flow": 1.284259259259259,
+   "change_pct": -27.901234567901245,
+   "force_N": 268.7828864686918
+  },
+  "1.5bar": {
+   "flow": 1.076171875,
+   "change_pct": -39.583333333333336,
+   "force_N": 403.17432970303764
+  },
+  "2bar": {
+   "flow": 0.892824074074074,
+   "change_pct": -49.876543209876544,
+   "force_N": 537.5657729373836
+  },
+  "3bar": {
+   "flow": 0.59375,
+   "change_pct": -66.66666666666667,
+   "force_N": 806.3486594060753
+  }
+ },
+ "squeeze_to_hold_1p6_at_6bar": {
+  "10pct_too_open": {
+   "bar": 0.6312359528763096,
+   "force_N": 169.6654214569096
+  },
+  "25pct_too_open": {
+   "bar": 1.0096471384186145,
+   "force_N": 271.37587217901
+  },
+  "50pct_too_open": {
+   "bar": 1.5243923550779641,
+   "force_N": 409.7305773086621
+  },
+  "100pct_too_open": {
+   "bar": 2.2810728313097997,
+   "force_N": 613.1133398447591
+  }
+ },
+ "zoned": {
+  "c5_r0": {
+   "total": 7.000000000000015,
+   "bal": 2.842170943040401e-14,
+   "lane_out": 0.21428571428571425,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.734013290209436,
+   "lane_in": 0.21428571428571527
+  },
+  "c5_r0.25": {
+   "total": 5.202318575136505,
+   "bal": 4.529709940470639e-14,
+   "lane_out": 0.186574912592442,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.6105420280488528,
+   "lane_in": 0.09555389080845687
+  },
+  "c5_r1": {
+   "total": 3.0834630688534044,
+   "bal": 2.708944180085382e-14,
+   "lane_out": 0.1709941566319718,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.543784889435649,
+   "lane_in": 0.06754368738093848
+  },
+  "c5_r3": {
+   "total": 1.491663500712818,
+   "bal": 1.176836406102666e-14,
+   "lane_out": 0.16327766944523206,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.5120943992604808,
+   "lane_in": 0.05772894918184368
+  },
+  "c20_r0": {
+   "total": 11.499999999999954,
+   "bal": -3.375077994860476e-14,
+   "lane_out": 0.5217391304347834,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 2.1222558173446764,
+   "lane_in": 0.5217391304347802
+  },
+  "c20_r0.25": {
+   "total": 6.0272890330740685,
+   "bal": 5.861977570020827e-14,
+   "lane_out": 0.34877038598940585,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 1.3458753163015775,
+   "lane_in": 0.13852395896118067
+  },
+  "c20_r1": {
+   "total": 3.2716463977620607,
+   "bal": 2.708944180085382e-14,
+   "lane_out": 0.2900615577699157,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 1.0879855857405774,
+   "lane_in": 0.07973946289850126
+  },
+  "c20_r3": {
+   "total": 1.5277492761632048,
+   "bal": 1.199040866595169e-14,
+   "lane_out": 0.26561539763673864,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.9831062601017739,
+   "lane_in": 0.061884441328046616
+  },
+  "half_depth_c20_r0": {
+   "total": 6.405651871011312,
+   "bal": -3.375077994860476e-14,
+   "lane_out": 0.07221132480083065,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.14823026828088545,
+   "lane_in": 0.22562375281817248
+  },
+  "half_depth_c20_r1": {
+   "total": 2.9831064570801606,
+   "bal": 2.708944180085382e-14,
+   "lane_out": 0.060216743840778054,
+   "lane_area": 0.05172413793103448,
+   "healthy_cv": 0.055620787219812284,
+   "lane_in": 0.06409352499214499
+  }
+ },
+ "milk": {
+  "kJ": 44.526900000000005,
+  "steam_g": 18.36463746597377,
+  "dilution_pct": 8.914872556297947,
+  "flash_1p8kW_s": 26.447118466276226,
+  "battery_kJ_1kg_Al_140_190C": 45.0,
+  "battery_plus_1p8kW_s": 1.4471184662762266,
+  "battery_warmup_kJ": 153.0,
+  "battery_recharge_s": 25.0,
+  "boiler_1L_reserve_g_130_to_115C": 28.636363636363637,
+  "scale_g_per_year_6_milks_150ppm": 6.032783407572384
+ },
+ "heat_up_kJ": {
+  "C2_brew_circuit": 58.3,
+  "C2_with_steam_battery": 211.3,
+  "double_boiler_example": 833.355
+ },
+ "latte_electric_kJ": {
+  "useful": 56.14996000000001
+ },
+ "induction_jug": {
+  "500W": {
+   "wall_above_milk_C": 13.333333333333334,
+   "seconds": 89.05380000000001
+  },
+  "1000W": {
+   "wall_above_milk_C": 26.666666666666668,
+   "seconds": 44.526900000000005
+  },
+  "1500W": {
+   "wall_above_milk_C": 40.0,
+   "seconds": 29.6846
+  }
+ },
+ "shot_clock_s": {
+  "wet": 10,
+  "brew_36g_at_1p6": 22.5,
+  "total": 32.5
+ },
+ "floating_plate_6bar": {
+  "drop0bar_slides": {
+   "flow_k1": 1.78125,
+   "flow_rise_pct_if_puck_25pct_more_open": 25.0,
+   "flow_rise_pct_if_puck_50pct_more_open": 49.99999999999996
+  },
+  "drop0bar_fixed": {
+   "flow_k1": 1.78125,
+   "flow_rise_pct_if_puck_25pct_more_open": 25.0,
+   "flow_rise_pct_if_puck_50pct_more_open": 49.99999999999996
+  },
+  "drop0.5bar_slides": {
+   "flow_k1": 1.5133902868910534,
+   "flow_rise_pct_if_puck_25pct_more_open": 17.31389548765896,
+   "flow_rise_pct_if_puck_50pct_more_open": 32.1154512721765
+  },
+  "drop0.5bar_fixed": {
+   "flow_k1": 1.7279080941780678,
+   "flow_rise_pct_if_puck_25pct_more_open": 22.6250010641899,
+   "flow_rise_pct_if_puck_50pct_more_open": 43.544661011205086
+  },
+  "drop1bar_slides": {
+   "flow_k1": 1.3621544385513986,
+   "flow_rise_pct_if_puck_25pct_more_open": 14.473474786457663,
+   "flow_rise_pct_if_puck_50pct_more_open": 26.371924096393773
+  },
+  "drop1bar_fixed": {
+   "flow_k1": 1.668755130400625,
+   "flow_rise_pct_if_puck_25pct_more_open": 19.866842179624665,
+   "flow_rise_pct_if_puck_50pct_more_open": 36.563854037643154
+  },
+  "drop2bar_slides": {
+   "flow_k1": 1.1802394185635596,
+   "flow_rise_pct_if_puck_25pct_more_open": 11.794236609473296,
+   "flow_rise_pct_if_puck_50pct_more_open": 21.206368885489923
+  },
+  "drop2bar_fixed": {
+   "flow_k1": 1.5480842216370174,
+   "flow_rise_pct_if_puck_25pct_more_open": 15.127506523958157,
+   "flow_rise_pct_if_puck_50pct_more_open": 26.25183705321861
+  }
+ },
+ "flow_led_pressure_for_1p6": {
+  "k1": 4.435623103968847,
+  "k1.25": 2.9303449810283837,
+  "k1.5": 2.234431419078398,
+  "k2": 1.532547058792849
+ },
+ "stir_press_18g_dose": {
+  "water45_held0.6": {
+   "cup_g": 39.24,
+   "yield_pct": 21.95683453237411,
+   "strength_pct": 10.071942446043169
+  },
+  "water45_held1.0": {
+   "cup_g": 32.04,
+   "yield_pct": 17.92805755395684,
+   "strength_pct": 10.071942446043169
+  },
+  "water45_held1.4": {
+   "cup_g": 24.84,
+   "yield_pct": 13.899280575539573,
+   "strength_pct": 10.071942446043169
+  },
+  "water54_held0.6": {
+   "cup_g": 48.24,
+   "yield_pct": 22.878048780487813,
+   "strength_pct": 8.53658536585366
+  },
+  "water54_held1.0": {
+   "cup_g": 41.04,
+   "yield_pct": 19.463414634146346,
+   "strength_pct": 8.53658536585366
+  },
+  "water54_held1.4": {
+   "cup_g": 33.84,
+   "yield_pct": 16.048780487804883,
+   "strength_pct": 8.53658536585366
+  },
+  "water63_held0.6": {
+   "cup_g": 57.24000000000001,
+   "yield_pct": 23.55555555555556,
+   "strength_pct": 7.407407407407408
+  },
+  "water63_held1.0": {
+   "cup_g": 50.040000000000006,
+   "yield_pct": 20.592592592592595,
+   "strength_pct": 7.407407407407408
+  },
+  "water63_held1.4": {
+   "cup_g": 42.84,
+   "yield_pct": 17.629629629629633,
+   "strength_pct": 7.407407407407408
+  }
+ },
+ "fines_diffusion_s": {
+  "25um": 0.633257397764611,
+  "50um": 2.533029591058444,
+  "100um": 10.132118364233776,
+  "200um": 40.5284734569351
+ },
+ "mains_W": {
+  "steam": 1800,
+  "trim": 350,
+  "motor_electronics": 60,
+  "sum": 2210,
+  "socket_230V_10A": 2300
+ }
+}
