@@ -1,12 +1,12 @@
-# Espresso machine C5.1: a 3 litre tank on the back
+# Espresso machine C5.1: a 2.9 litre tank on the back
 
 25 December 2026. Concept, nothing built. Changes [C5.0](../C5.0/README.md) only where listed; everything else there stands. 3D model: <https://claude.ai/artifact/BnJSNYBi7ht16ep14kniFv>. Layout and checks: `python3 model/layout.py --check`.
 Tags: **C** calculated, **A** assumption, **E** my estimate.
 
 |Item|C5.0|C5.1|
 |---|---|---|
-|Tank|1.7 l, beside the head|**New: 3.0 l, on the back** (C)|
-|Milk drinks per filling|13|**23**, at 128 ml each: 67 coffee, 16 steam, 45 rinsing and drain (A)|
+|Tank|1.7 l, beside the head|**New: 2.9 l, on the back** (measured in the 3D model)|
+|Milk drinks per filling|13|**22**, at 128 ml each: 67 coffee, 16 steam, 45 rinsing and drain (A)|
 |Width|270 mm|**207 mm**|
 |Cup|Off centre|**In the centre**|
 |Depth|345 mm|**428 mm** with the tank, without the handle|
@@ -28,4 +28,6 @@ Tags: **C** calculated, **A** assumption, **E** my estimate.
 
 About 197 N of downward push on the handle is needed to tip the machine with an empty tank (C). A full tank makes it steadier.
 
-Open: water filter in the tank. Feet that grip while the handle is locked in, yet let about 17 kg slide forward.
+Open: water filter in the tank. Feet that grip while the handle is locked in, yet let about 19 kg slide forward.
+
+**3D model results.** Empty weight 15.4 kg, against my 13 kg estimate: sheet steel and frame are heavier than I assumed. No clashes over the full travel of piston, tank and levers. The piston and its hollow rod carry 1370 N (9 bar) at 5.7 MPa against 215 MPa allowed, so the rod is not the weak point. Not checked: screw, nut, bearing, seals, wear, leaks and heat.

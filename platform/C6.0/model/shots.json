@@ -1,0 +1,274 @@
+{
+ "Classic: fixed 9 bar, stop by weight": {
+  "extraction_pct": 22.054132223798725,
+  "strength_pct": 11.032464752919902,
+  "spread_extraction": 1.5342621119476412,
+  "spread_strength": 0.7797023050695258,
+  "same_cup_again_pct": 45.625,
+  "uneven_points": 4.025603935739099,
+  "coffee_left_behind_pct": 23.400000000000002,
+  "extraction_with_weak_spot": 21.36118981525239,
+  "extraction_without": 22.438023394966972,
+  "same_cup_weak_spot_pct": 43.899018232819074,
+  "seconds_10_90": [
+   20.222689036642954,
+   35.296757849502875
+  ]
+ },
+ "Best rival: soak, controlled flow, stop by weight": {
+  "extraction_pct": 23.08426735862042,
+  "strength_pct": 11.547866295246644,
+  "spread_extraction": 1.1352225453144986,
+  "spread_strength": 0.5877058023600069,
+  "same_cup_again_pct": 66.4,
+  "uneven_points": 4.306881325160353,
+  "coffee_left_behind_pct": 23.400000000000002,
+  "extraction_with_weak_spot": 22.551635070381035,
+  "extraction_without": 23.37934647401644,
+  "same_cup_weak_spot_pct": 68.30294530154278,
+  "seconds_10_90": [
+   32.05071708073073,
+   40.296757849502875
+  ]
+ },
+ "+ full-width floor": {
+  "extraction_pct": 24.264721112221473,
+  "strength_pct": 12.138423155104167,
+  "spread_extraction": 1.1330586726974459,
+  "spread_strength": 0.5895395208281171,
+  "same_cup_again_pct": 67.625,
+  "uneven_points": 1.8805910966175161,
+  "coffee_left_behind_pct": 14.747850000000001,
+  "extraction_with_weak_spot": 23.738818652629757,
+  "extraction_without": 24.55607189208853,
+  "same_cup_weak_spot_pct": 68.16269284712483,
+  "seconds_10_90": [
+   32.031372503179625,
+   39.01027183090688
+  ]
+ },
+ "+ reads the grind and sets the time": {
+  "extraction_pct": 24.490593534330177,
+  "strength_pct": 12.251394675035765,
+  "spread_extraction": 0.9444598553471769,
+  "spread_strength": 0.49955463036681796,
+  "same_cup_again_pct": 79.77499999999999,
+  "uneven_points": 1.9156046995759977,
+  "coffee_left_behind_pct": 15.344550000000002,
+  "extraction_with_weak_spot": 24.062384740896935,
+  "extraction_without": 24.727821871329326,
+  "same_cup_weak_spot_pct": 90.04207573632539,
+  "seconds_10_90": [
+   32.139105952816436,
+   41.53757824318076
+  ]
+ },
+ "+ strength sensor, 3 % error": {
+  "extraction_pct": 24.515758236668823,
+  "strength_pct": 12.217376582969607,
+  "spread_extraction": 0.9860689336382555,
+  "spread_strength": 0.4115731157587846,
+  "same_cup_again_pct": 80.80000000000001,
+  "uneven_points": 1.909128474487836,
+  "coffee_left_behind_pct": 15.16905,
+  "extraction_with_weak_spot": 24.06527985986435,
+  "extraction_without": 24.7653239574626,
+  "same_cup_weak_spot_pct": 91.164095371669,
+  "seconds_10_90": [
+   32.14942450668,
+   41.78068890277729
+  ]
+ },
+ "+ puck thinner at the wall": {
+  "extraction_pct": 24.699678639995028,
+  "strength_pct": 12.35613177757031,
+  "spread_extraction": 0.915472073159057,
+  "spread_strength": 0.4899830969342578,
+  "same_cup_again_pct": 80.375,
+  "uneven_points": 1.4044065975089994,
+  "coffee_left_behind_pct": 6.47595,
+  "extraction_with_weak_spot": 24.329970131233242,
+  "extraction_without": 24.904497728376654,
+  "same_cup_weak_spot_pct": 90.04207573632539,
+  "seconds_10_90": [
+   31.992792906087594,
+   41.27154840245708
+  ]
+ },
+ "+ shut tap, if it closes a quarter of the unevenness": {
+  "extraction_pct": 24.6655157473722,
+  "strength_pct": 12.33889355254463,
+  "spread_extraction": 0.9073068032878046,
+  "spread_strength": 0.4821970349403003,
+  "same_cup_again_pct": 79.45,
+  "uneven_points": 1.8074299571185353,
+  "coffee_left_behind_pct": 14.736150000000004,
+  "extraction_with_weak_spot": 24.412269405332744,
+  "extraction_without": 24.805814614407264,
+  "same_cup_weak_spot_pct": 86.88639551192145,
+  "seconds_10_90": [
+   32.36966458942775,
+   41.5568592155092
+  ]
+ },
+ "+ shut tap, if it closes half": {
+  "extraction_pct": 24.785100431648914,
+  "strength_pct": 12.398691004811727,
+  "spread_extraction": 0.9002479180058198,
+  "spread_strength": 0.4784659165308573,
+  "same_cup_again_pct": 78.675,
+  "uneven_points": 1.7218583207980898,
+  "coffee_left_behind_pct": 13.4784,
+  "extraction_with_weak_spot": 24.64845107057621,
+  "extraction_without": 24.860804390036506,
+  "same_cup_weak_spot_pct": 82.95932678821879,
+  "seconds_10_90": [
+   32.51985375958836,
+   41.67589141305905
+  ]
+ },
+ "Rival that also reads the grind, normal basket": {
+  "extraction_pct": 23.306583144679557,
+  "strength_pct": 11.659061214668732,
+  "spread_extraction": 0.9488894789362189,
+  "spread_strength": 0.49831545198982236,
+  "same_cup_again_pct": 78.525,
+  "uneven_points": 4.362940229827808,
+  "coffee_left_behind_pct": 23.400000000000002,
+  "extraction_with_weak_spot": 22.870707641759264,
+  "extraction_without": 23.548058850648605,
+  "same_cup_weak_spot_pct": 90.18232819074333,
+  "seconds_10_90": [
+   32.530127929777095,
+   42.39823174941526
+  ]
+ },
+ "does_the_order_hold": [
+  {
+   "weak_p": 0.1,
+   "grind": 0.1,
+   "patch": 0.1,
+   "rival": 90.975,
+   "ours": 95.35
+  },
+  {
+   "weak_p": 0.1,
+   "grind": 0.1,
+   "patch": 0.3,
+   "rival": 85.075,
+   "ours": 92.07499999999999
+  },
+  {
+   "weak_p": 0.1,
+   "grind": 0.25,
+   "patch": 0.1,
+   "rival": 65.77499999999999,
+   "ours": 78.225
+  },
+  {
+   "weak_p": 0.1,
+   "grind": 0.25,
+   "patch": 0.3,
+   "rival": 65.675,
+   "ours": 78.725
+  },
+  {
+   "weak_p": 0.1,
+   "grind": 0.4,
+   "patch": 0.1,
+   "rival": 47.925000000000004,
+   "ours": 68.10000000000001
+  },
+  {
+   "weak_p": 0.1,
+   "grind": 0.4,
+   "patch": 0.3,
+   "rival": 47.949999999999996,
+   "ours": 68.65
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.1,
+   "patch": 0.1,
+   "rival": 89.1,
+   "ours": 94.85
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.1,
+   "patch": 0.3,
+   "rival": 83.45,
+   "ours": 91.375
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.25,
+   "patch": 0.1,
+   "rival": 66.975,
+   "ours": 79.7
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.25,
+   "patch": 0.3,
+   "rival": 66.64999999999999,
+   "ours": 79.4
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.4,
+   "patch": 0.1,
+   "rival": 49.4,
+   "ours": 69.975
+  },
+  {
+   "weak_p": 0.35,
+   "grind": 0.4,
+   "patch": 0.3,
+   "rival": 50.8,
+   "ours": 69.39999999999999
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.1,
+   "patch": 0.1,
+   "rival": 90.375,
+   "ours": 93.7
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.1,
+   "patch": 0.3,
+   "rival": 85.175,
+   "ours": 91.025
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.25,
+   "patch": 0.1,
+   "rival": 69.35,
+   "ours": 81.625
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.25,
+   "patch": 0.3,
+   "rival": 68.175,
+   "ours": 80.80000000000001
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.4,
+   "patch": 0.1,
+   "rival": 52.425,
+   "ours": 71.25
+  },
+  {
+   "weak_p": 0.6,
+   "grind": 0.4,
+   "patch": 0.3,
+   "rival": 53.27499999999999,
+   "ours": 70.89999999999999
+  }
+ ]
+}

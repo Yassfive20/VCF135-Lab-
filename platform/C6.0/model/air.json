@@ -1,0 +1,32 @@
+{
+ "at_3_bar": {
+  "0.1 ml air": {
+   "piston_mm": 0.04932487905740559,
+   "ml": 0.07500000000000001,
+   "encoder_steps": 3.7500000000000004
+  },
+  "0.3 ml air": {
+   "piston_mm": 0.1479746371722167,
+   "ml": 0.22499999999999998,
+   "encoder_steps": 11.249999999999998
+  },
+  "1.0 ml air": {
+   "piston_mm": 0.4932487905740558,
+   "ml": 0.75,
+   "encoder_steps": 37.5
+  },
+  "5.0 ml air": {
+   "piston_mm": 2.466243952870279,
+   "ml": 3.75,
+   "encoder_steps": 187.5
+  }
+ },
+ "water_gives_ml_at_3_bar": 0.029807999999999998,
+ "delay_s_from_1_ml_at_6_bar_and_1.6_ml_s": 0.5357142857142857,
+ "first_fill": {
+  "to_fill_ml": 131,
+  "strokes": 3,
+  "seconds": 58.5
+ },
+ "air_released_by_heating_the_can_ml": 1.53425
+}

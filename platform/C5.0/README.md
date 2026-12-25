@@ -1,6 +1,6 @@
 # Espresso machine C5.0: the camera has to earn its place, and the piston gets a real one
 
-> **Superseded in part by [C5.1](../C5.1/README.md):** the tank moves to the back and grows from 1.7 to 3.0 litres, the machine becomes 207 mm wide.
+> **Superseded in part by [C5.1](../C5.1/README.md):** the tank moves to the back and grows from 1.7 to 2.9 litres, the machine becomes 207 mm wide.
 
 25 December 2026. Concept, nothing built. Builds on C1.0 to [C4.0](../C4.0/README.md); where they differ, this file wins. 3D model: <https://claude.ai/artifact/BnJSNYBi7ht16ep14kniFv>.
 Calculations: `python3 model/camera_value.py --check`, `model/loop_value.py`, `model/layout.py`, same option.
