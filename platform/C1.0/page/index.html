@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clean-sheet espresso machine C1.0</title>
+<meta name="claude:search" content="Illustrated design study for a new espresso machine worked out from first principles. Covers what controls a shot, pump and piston choice, heating, group head, sensors, the feedback loop, electronics, cost and test gates. Includes a cutaway drawing, a small puck simulator and charts. Also known as an espresso design basis, concept report or engineering brief.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1310);--ink:light-dark(#1f1512,#f4ebe6);--soft:light-dark(#66544d,#bda79d);--line:light-dark(#e3d9d4,#3d2c26);--pale:light-dark(#eef6fa,#13262f);--water:light-dark(#0b7fab,#2f9fd0);--hot:light-dark(#d9480f,#e8590c);--third:light-dark(#7a5cc0,#9775dd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(33px,5vw,52px);font-weight:600}h2{font-size:clamp(26px,3.4vw,38px);font-weight:600;max-width:22em}h3{font-size:19px;font-weight:600;line-height:1.25}
+p{max-width:68ch;margin:14px 0}.note{color:var(--soft);font-size:14px}
+a{color:inherit;text-underline-offset:3px}
+.hero{background:#2b1610;color:#f8efea}.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center}
+.hero svg{width:100%;max-width:520px;height:auto;display:block;margin:auto}.hero .note{color:#cdb4a9}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:22px;overflow-x:auto;padding:0 max(5vw,16px)}nav a{flex:none;padding:12px 0;text-decoration:none;font-weight:500;font-size:15px}
+.pale{background:var(--pale)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,52px);margin-top:26px;align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.three p,.two p{margin:8px 0}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 18px;align-items:center;margin:14px 0}.bar i{display:block;height:22px;border-radius:0 4px 4px 0;background:var(--water)}.bar b{font-variant-numeric:tabular-nums;white-space:nowrap}.bar span{display:flex;align-items:center;gap:10px}.bar small{display:block;color:var(--soft);font-size:14px}
+.big{font-size:clamp(34px,4.6vw,50px);font-weight:600;line-height:1;color:var(--hot)}
+table{border-collapse:collapse;width:100%;margin-top:22px;font-size:15px}th{font-weight:600;text-align:start;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;vertical-align:top}tr.pick td{font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:18px 30px;margin:22px 0}.ctl label,.ctl fieldset{border:0;padding:0;margin:0;font-weight:500;flex:1 1 230px}.ctl legend{padding:0;margin-bottom:6px}
+.seg{display:flex;gap:8px}.seg label{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1.5px solid var(--ink);border-radius:6px;cursor:pointer}.seg label:has(:checked){background:var(--ink);color:var(--bg)}.seg input{accent-color:var(--hot)}
+input[type=range]{width:100%;height:44px;accent-color:var(--hot);margin:0}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.plot{position:relative}.plot svg{width:100%;height:330px;display:block;touch-action:pan-y}.plot text{fill:var(--soft);font:13px Archivo,Arial,sans-serif}.plot text.k{fill:var(--ink);font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.4;display:none;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:10px 0}.key span::before{content:"";display:inline-block;width:18px;height:3px;vertical-align:middle;margin-inline-end:7px;background:var(--c)}
+ol.loop{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:3px}ol.loop li{background:light-dark(#0b7fab,#2580ab);color:#fff;padding:18px 22px}ol.loop li:nth-child(2){margin-inline-start:4%;background:light-dark(#0a6a8f,#1f7ea8)}ol.loop li:nth-child(3){margin-inline-start:8%;background:light-dark(#08526f,#155f80)}ol.loop p{margin:4px 0 0}
+.dark{background:#2b1610;color:#f8efea}.dark p.note{color:#cdb4a9}.dark a{color:#fff}.dark h3{color:#fff}
+.dark table{--line:#57382d;--ink:#f8efea}
+@media(max-width:820px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr);gap:20px}.hero svg{max-width:420px}}
+@media(max-width:600px){table{font-size:14.5px}.bar{grid-template-columns:minmax(0,1fr)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft);font-weight:400;white-space:normal}.dark .stack td::before{color:#cdb4a9}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="hero band"><div class="in"><div>
+<h1>Push cold water with a piston, heat it just before the coffee, and let the puck report back</h1>
+<p>This is the machine I would design from zero. A motor-driven piston replaces the pump, so flow is known instead of guessed. A small can of water is heated before the shot, and a tiny fast heater at the group corrects the rest. One pressure sensor then shows what the coffee is doing.</p>
+<p><strong>Where the money goes:</strong> flow control, stopping at the right weight, and wetting the coffee evenly. <strong>Where it does not:</strong> kilos of brass, tenths of a degree, or a dissolved-solids number we cannot defend.</p>
+<p class="note">Design basis C1.0, 25 December 2026. Concept only. Nothing has been built, and the calculations need a test rig to confirm them.</p>
+</div>
+<svg viewBox="0 0 470 590" role="img" aria-label="Water path: tank, valve, motor-driven piston, heated can, trim heater, group, coffee puck, cup">
+<defs><linearGradient id="can" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb08f"/><stop offset=".25" stop-color="#ff7a4d"/><stop offset="1" stop-color="#ff5a2e"/></linearGradient>
+<linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#8d8a88"/><stop offset=".35" stop-color="#e9e6e4"/><stop offset="1" stop-color="#9c9896"/></linearGradient>
+<linearGradient id="cw" x1="0" x2="1"><stop offset="0" stop-color="#3ba7d6"/><stop offset="1" stop-color="#7fd0f0"/></linearGradient></defs>
+<g fill="none" stroke-width="8" stroke-linejoin="round"><path d="M65 170V196H176" stroke="#5cbfe6"/><path d="M190 230V196" stroke="#5cbfe6"/><path d="M190 196H262V222H335V205" stroke="#5cbfe6"/><path d="M335 62V34H436V262H335V282" stroke="#ff6a3c"/></g>
+<rect x="20" y="52" width="90" height="120" rx="8" fill="#f8efea" opacity=".16"/><path d="M20 84H110V164a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8z" fill="url(#cw)"/>
+<circle cx="190" cy="196" r="17" fill="url(#st)" stroke="#2b1610" stroke-width="3"/><path d="M181 196h18M190 196v9" stroke="#2b1610" stroke-width="3"/>
+<rect x="146" y="230" width="88" height="150" rx="6" fill="url(#st)"/><rect x="154" y="238" width="72" height="142" fill="#53372d"/><rect x="154" y="238" width="72" height="66" fill="url(#cw)"/><rect x="154" y="304" width="72" height="20" fill="#f4f0ee"/><path d="M154 311h72" stroke="#2b1610" stroke-width="3"/>
+<rect x="184" y="324" width="12" height="78" fill="#d5d0cd"/><path d="M184 334l12-6m-12 16l12-6m-12 16l12-6m-12 16l12-6m-12 16l12-6m-12 16l12-6" stroke="#7a706b" stroke-width="2"/>
+<rect x="142" y="392" width="96" height="74" rx="6" fill="#151010"/><rect x="142" y="392" width="96" height="14" rx="4" fill="url(#st)"/>
+<rect x="293" y="62" width="84" height="143" rx="12" fill="url(#can)" stroke="#f4f0ee" stroke-width="4"/>
+<rect x="318" y="280" width="34" height="38" rx="4" fill="#ff5a2e" stroke="#f4f0ee" stroke-width="3"/><path d="M323 289h24M323 299h24M323 309h24" stroke="#fff" stroke-width="2.5"/>
+<path d="M272 318H398L408 352H262Z" fill="url(#st)"/><path d="M280 360H390" stroke="#ff8a63" stroke-width="5" stroke-dasharray="4 5"/>
+<path d="M270 352H400V412a10 10 0 0 1-10 10H280a10 10 0 0 1-10-10z" fill="none" stroke="#e9e6e4" stroke-width="5"/><rect x="277" y="368" width="116" height="42" fill="#7b4427"/><path d="M285 378h5m12 8h6m10-7h5m13 9h6m10-9h5m10 8h6M292 399h6m16 3h5m14-4h6m13 4h5" stroke="#b87449" stroke-width="4" stroke-linecap="round"/>
+<path d="M403 372h50a9 9 0 0 1 0 22h-50z" fill="#151010"/>
+<path d="M326 424q-2 40 2 72M344 424q3 40-2 72" stroke="#a85a2a" stroke-width="5" fill="none"/>
+<path d="M296 492H374V524a22 22 0 0 1-22 22H318a22 22 0 0 1-22-22z" fill="#f8efea"/><path d="M302 500H368V508H302z" fill="#c98448"/><path d="M374 500h9a10 10 0 0 1 0 24h-10" fill="none" stroke="#f8efea" stroke-width="6"/>
+<g fill="#ffd9c9" stroke="#2b1610" stroke-width="2"><circle cx="190" cy="466" r="8"/><circle cx="403" cy="336" r="8"/><circle cx="352" cy="262" r="8"/></g>
+<g fill="#f8efea" font-family="Archivo,Arial,sans-serif" font-size="15.5" font-weight="500"><text x="65" y="42" text-anchor="middle">Cold tank</text><text x="172" y="166" text-anchor="middle">Valve</text><text x="134" y="300" text-anchor="end">Piston,</text><text x="134" y="319" text-anchor="end">114 ml</text><text x="134" y="428" text-anchor="end">Motor</text><text x="190" y="492" text-anchor="middle">Position = flow</text><text x="284" y="112" text-anchor="end">Shot-sized</text><text x="284" y="131" text-anchor="end">can, 91 °C</text><text x="365" y="305">Trim heater</text><text x="416" y="345" font-size="13.5">Press.</text><text x="358" y="250" font-size="14">Temp.</text><text x="414" y="417" font-size="15">Puck</text></g></svg>
+</div></header>
+
+<nav aria-label="Sections"><a href="#shot">The shot</a><a href="#pressure">Pressure</a><a href="#pump">Pump</a><a href="#heat">Heat</a><a href="#group">Group</a><a href="#sense">Sensors</a><a href="#loop">Feedback</a><a href="#build">Build</a><a href="#gates">Tests</a><a href="#yours">Your machine</a></nav>
+
+<section class="band" id="shot"><div class="in"><h2>The amount of water matters most. Temperature matters less than the industry says.</h2>
+<p>A machine delivers water: how fast, how hot, how much, how evenly. Pressure is the coffee's answer to flow, so the two are one lever, not two. These bars show how far each lever moved extraction yield (the share of the dry coffee that ends up in the cup) in a 15-point lab experiment.</p>
+<div id="lev"></div>
+<p class="note">Recalculated from the raw data in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10418593/">Schmieder et al. 2023</a>: one coffee, 20 g dose, flow-controlled machine. Average over the corner points of the design. Points on the axes alone give smaller temperature (0.25) and larger grind (1.4) effects. Extracted mass is not taste.</p>
+<div class="three"><div><div class="big">5 g late</div><p>Stopping at 45 g instead of 40 g drops strength from 9.7% to 8.9% and shifts yield 0.55 points.</p></div><div><div class="big">2 °C off</div><p>Shifts yield by about 0.18 points. I would design for one degree and not pay for a tenth.</p></div><div><div class="big">Grind</div><p>On an ordinary machine grind mostly works by changing the flow. Hold the flow and much of that sensitivity goes away.</p></div></div>
+<p>Dose, grind, distribution, roast and water stay in your hands. The machine can detect the first three and tell you.</p></div></section>
+
+<section class="band pale" id="pressure"><div class="in"><h2>Above 6 bar, pushing harder does almost nothing</h2>
+<p>Wet coffee compresses like a sponge. More pressure squeezes the paths shut, so flow levels off. Compare the two ways of driving three pucks that differ only in grind.</p>
+<div class="ctl"><fieldset><legend>The machine holds</legend><div class="seg"><label><input type="radio" name="mode" id="mP" checked>Pressure</label><label><input type="radio" name="mode" id="mF">Flow</label></div></fieldset>
+<label for="set"><span id="setL"></span><input type="range" id="set" min="2" max="11" step="0.1" value="9"></label>
+<label for="var"><span id="varL"></span><input type="range" id="var" min="0" max="30" step="1" value="15"></label></div>
+<div class="plot"><svg id="puck" role="img" aria-label="Flow against pressure for three pucks"></svg></div>
+<table id="pt"><thead><tr><th>Puck</th><th>Pressure</th><th>Flow</th><th>Time for 36 g</th></tr></thead><tbody></tbody></table>
+<p class="note">Law fitted by <a href="https://arxiv.org/abs/2512.21528">Waszkiewicz et al. 2026</a> to 60 shots of one coffee (18.5 g, 58 mm, plateau 1.90 ± 0.15 g/s). Grind differences are my simplification. In flow mode I cap pressure at 9 bar.</p>
+<div class="two"><div><h3>Decision: lead with flow, cap the pressure</h3><p>Normal shots would run at 3 to 7 bar. With 10% variation between pucks, contact time varies by ±1.9 s at a fixed 9 bar and ±0.3 s when flow leads. Classic 9 bar stays available as a mode.</p></div><div><h3>No mode cures a channel</h3><p>If 5% of the puck is five times more open, it takes 21% of the water at any pressure. Leading with flow only stops feeding it. Prevention happens in the first seconds, during wetting.</p></div></div></div></section>
+
+<section class="band" id="pump"><div class="in"><h2>You were right about the piston, with one change: keep it cold</h2>
+<p>Pushing espresso takes less than 2 watts of real hydraulic work. The pump problem is precision, not power. Put the piston before the heater and its seal never meets hot water or scale.</p>
+<table class="stack"><thead><tr><th>Option</th><th>For</th><th>Against</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>Vibration pump</td><td>Cheapest, proven, strong enough</td><td>Pulses of 85 µl, flow changes with pressure, noisy, tied to local mains</td><td>Fallback</td></tr>
+<tr><td>Rotary vane</td><td>Smooth, can be plumbed in</td><td>Bulky, needs a bypass and a flow meter</td><td>No</td></tr>
+<tr><td>Magnetic gear pump</td><td>Smooth, compact, continuous</td><td>Slips as pressure rises, expensive</td><td>No</td></tr>
+<tr><td>Hot piston above the coffee</td><td>Shortest path</td><td>Hot seal, hot drive, heavy cylinder to warm</td><td>No</td></tr>
+<tr class="pick"><td>Cold piston, 24 V motor</td><td>Its position is the flow meter, no pulses, quiet, same motor worldwide</td><td>One shot per stroke, 10 s refill, air must be purged</td><td>Selected</td></tr></tbody></table>
+<div class="three"><div><div class="big">38 µl</div><p>One full motor step, against about 520 µl for one pulse of a <a href="https://www.daitron.com/documents/932-930x_Vxxxx_GB_24V_V01.pdf">common turbine flow meter</a>.</p></div><div><div class="big">1.2 N·m</div><p>Motor torque at 9 bar through a 5 mm ball screw, with a 44 mm bore and 75 mm stroke. A standard mid-size stepper does it without gears.</p></div><div><div class="big">±1.2 g</div><p>Expected error on cup weight without a scale: water pushed, minus what fills the group and stays in the puck. An assumption to verify.</p></div></div>
+<p>The piston can also check its own health. Pressing against a closed valve each morning reveals trapped air, a tired seal or a leak before you notice them in the cup.</p>
+<p><strong>The honest caveat:</strong> I found no good evidence that pump type alone changes taste. The piston costs roughly €30 to 40 more than a vibration pump with its meter and valve. It has to win a test, set out below, or it goes.</p></div></section>
+
+<section class="band pale" id="heat"><div class="in"><h2>Heat the water before the shot, not during it</h2>
+<p>A shot is a batch of about 80 ml. Heating it on the fly needs over 2 kW during the fast fill, so most machines let the first water run cold. Brass resists change, which includes the changes you want, and takes 20 minutes or more to warm. A shot-sized can plus a small, fast heater at the group does both jobs.</p>
+<div class="key"><span style="--c:var(--hot)">Charged can + trim heater</span><span style="--c:var(--water)">Compact thermoblock, well tuned</span><span style="--c:var(--third)">Low-mass inline heater</span></div>
+<div class="plot" id="tw"><svg id="therm" role="img" aria-label="Simulated water temperature at the group over a 30 second shot for three heater designs"></svg><div class="tip"></div></div>
+<p class="note">Simulated, with typical parameters I assumed and the same tuning search for each design. Target 93 °C. Fill 0–5 s, soak 5–10 s, brew 10–30 s.</p>
+<div class="two"><div><h3>What the model really says</h3><p>A well-tuned thermoblock is already within 1 °C while brewing. Its weakness is the fill, which dips to 81 °C. The can fixes the fill, warms up fast and draws less from the mains. Expect consistency, not a transformed cup.</p><p>My first version heated the can during the shot and the model showed 115 °C at the outlet. That variant is rejected. Even a can with no layering at all stays within about 1 °C on average.</p></div><div><h3>The dry puck is a cold sponge</h3><p>The first 3 g or so leave at close to room temperature, and full heat arrives after about 10 g. No boiler can prevent that. Slightly hotter fill water can compensate, which this design allows and a brass group does not.</p><p>Energy to warm up: about 58 kJ, against roughly 530 kJ for an E61 group with its boiler.</p></div></div></div></section>
+
+<section class="band" id="group"><div class="in"><h2>The group's real job lasts ten seconds: wet everything, dig nothing</h2>
+<div class="three">
+<div><h3>Spread, then calm</h3><p>About 90 small holes share the flow evenly, because each hole resists 80 times more than the passage feeding it. A fine mesh below kills the jets before they reach the coffee.</p></div>
+<div><h3>Screen that floats on the puck</h3><p>Little free water above the coffee means a faster response and a surface held in place while it swells. Promising and unproven, so it gets its own test.</p></div>
+<div><h3>Never pull water back mid-shot</h3><p>Researchers saw flow jump each time the pump was cycled, and blamed backflow cracking the puck. A piston can reverse, so the software must forbid it until the shot ends.</p></div>
+<div><h3>Close the edge</h3><p>Coffee packs loosely along the wall. Basket holes that stop short of it force that water inward through the bed.</p></div>
+<div><h3>Tamp for level, not force</h3><p>At 9 bar the water loads the puck with about 2.4 kN, twelve times a 20 kg tamp. An automatic tamper is not worth its cost here.</p></div>
+<div><h3>Stay with 58 mm</h3><p>I found no physical reason strong enough to give up the baskets and tools that already exist.</p></div></div></div></section>
+
+<section class="band pale" id="sense"><div class="in"><h2>Use cameras to train the machine, not to run it</h2>
+<p>Your infrared and camera idea is right for the laboratory. Steam and splashes make it fragile in a kitchen. On the test rig, cameras see where channels form while the cheap sensors record what that looks like. The product ships with the cheap sensors and that knowledge.</p>
+<table class="stack"><thead><tr><th>Sensor</th><th>What it tells us</th><th>Cost, est.</th><th>Where</th></tr></thead><tbody>
+<tr><td>Motor position</td><td>Flow and volume</td><td>€3</td><td>Every machine</td></tr><tr><td>Group pressure</td><td>Resistance of the puck, the key signal</td><td>€8–15</td><td>Every machine</td></tr><tr><td>Three temperatures</td><td>Tank, can, group</td><td>€3</td><td>Every machine</td></tr><tr><td>Load cell in the tray</td><td>Dose before, cup weight after</td><td>€6</td><td>Prosumer option</td></tr><tr><td>Light sensor at the spout</td><td>First drop, colour fading</td><td>€2</td><td>On trial</td></tr><tr><td>Visible and thermal cameras</td><td>Where water breaks through</td><td>€50+</td><td>Rig only</td></tr></tbody></table>
+<p><strong>Dissolved solids:</strong> it can be read through a prism without touching the coffee. But one degree of error looks like 0.1 point of strength, and crema, bubbles and film are unsolved. I would reserve space at the spout and promise nothing in version one. An <a href="https://hackaday.io/project/207334-open-coffee-tds-inline-refractometer">open project</a> is worth following.</p></div></section>
+
+<section class="band" id="loop"><div class="in"><h2>Three feedback loops, each at its own speed</h2>
+<ol class="loop"><li><h3>Within milliseconds: motion and heat</h3><p>The heater reacts before the water arrives, because the flow is commanded rather than discovered.</p></li><li><h3>During the shot: supervise</h3><p>Fill until pressure rises, soak, brew at the chosen flow, taper, stop on predicted weight. If resistance drops suddenly, ease off and mark the shot.</p></li><li><h3>Between shots: learn</h3><p>For each bean, learn where your grind sits and what one click does on your grinder. Then use one tap of taste feedback, changing one thing at a time.</p></li></ol>
+<table class="stack"><thead><tr><th>The machine sees</th><th>Likely cause</th><th>It does</th><th>It tells you</th></tr></thead><tbody>
+<tr><td>More water than usual to fill</td><td>Too little coffee</td><td>Adjusts the final weight</td><td>Add about n grams</td></tr><tr><td>Low resistance from the start</td><td>Grind too coarse</td><td>Lowers flow</td><td>n clicks finer</td></tr><tr><td>Pressure ceiling reached</td><td>Grind too fine</td><td>Accepts less flow</td><td>n clicks coarser</td></tr><tr><td>Resistance drops in a step</td><td>Channel</td><td>Lowers flow, ignores the shot for learning</td><td>Check distribution</td></tr><tr><td>Clean trace, you say sour</td><td>Under-extracted</td><td>More water next time, then more heat</td><td>Keep your grind</td></tr><tr><td>Clean trace, you say bitter</td><td>Over-extracted</td><td>Less water next time, then less heat</td><td>Keep your grind</td></tr></tbody></table>
+<p>In simulation, machine advice reached the target window in a median of 2 shots, and 3 shots for 9 people in 10. Adjusting by shot time alone took 3 and 7. That shows the method converges, not how real users will fare.</p></div></section>
+
+<section class="band pale" id="build"><div class="in"><h2>If wires can become a circuit board, so can the hoses</h2>
+<div class="three"><div><h3>Four modules</h3><p>Water, heat, power, steam. Each comes out with one screwdriver in under ten minutes. The valve, pressure sensor and relief sit on one block. Targets: 3 flexible pipes and 4 cables.</p></div>
+<div><h3>Mains in one closed box</h3><p>Everything else runs at 24 V or less. The hardest retrofit questions, such as guessing what the factory board is doing, disappear when we own the interface.</p></div>
+<div><h3>Two processors</h3><p>One runs motor, heat and stop. The other runs Wi-Fi and screen, and can crash without touching a shot. The current firmware shares one loop for both, and the P4 review showed that a 23 ms delay trips it.</p></div>
+<div><h3>Safety without software</h3><p>A relief valve, thermal cut-outs, a hardware current limit and a drain that opens when power is lost.</p></div>
+<div><h3>Built to be repaired</h3><p>Scale, rubber, heat on electronics and missing parts end machines. So: cold precision parts, standard seals, steam as its own replaceable module, public drawings. Target 15 years at 6 shots a day.</p></div>
+<div><h3>Cost</h3><p>About €305 to 415 of parts and assembly at 1,000 units, so roughly €900 to 1,250 sold direct with VAT. My judgement, ±30%, no quotes yet. Meticulous was <a href="https://techcrunch.com/2025/01/07/meticulous-shows-off-its-smart-espresso-machine-at-ces-2025">reported at $1,350</a> on pre-order.</p></div></div></div></section>
+
+<section class="band dark" id="gates"><div class="in"><h2>Five tests decide it, and each has a way out</h2>
+<table class="stack"><thead><tr><th>Test</th><th>How</th><th>Pass</th><th>If it fails</th></tr></thead><tbody>
+<tr><td>1. Piston</td><td>Cold water against needle valves, 24 V only</td><td>Holds ±0.1 bar, ±0.5 ml in 40 ml, vents on power loss</td><td>Bigger motor or gear pump</td></tr>
+<tr><td>2. Heat</td><td>Can and trim heater into a dummy puck</td><td>91 to 95 °C from fill to stop, ready in 90 s</td><td>Thermoblock with a slower fill</td></tr>
+<tr><td>3. Group</td><td>Dyed water and camera, 30 pucks per screen</td><td>Halves the edge-to-centre difference</td><td>Standard screen</td></tr>
+<tr><td>4. Coffee</td><td>30 shots each: piston, vibration pump with the same sensors, stock machine</td><td>Halves the spread in strength and wins a blind tasting</td><td>Ship the vibration pump, keep the rest</td></tr>
+<tr><td>5. Learning</td><td>10 users, 3 beans</td><td>On target by shot 3 for 80%</td><td>Give advice, automate nothing</td></tr></tbody></table>
+<h3 style="margin-top:34px">Patent check before spending on tooling</h3><p>An <a href="https://patents.google.com/patent/US12575694B2/en">active US patent</a> covers two inline heaters in series where flow is estimated from the temperature between them. Our flow comes from the piston, which looks like a real difference. That is my reading, not legal advice, and a patent attorney should confirm it.</p></div></section>
+
+<section class="band" id="yours"><div class="in"><h2>What already carries back to your VCF125</h2>
+<div class="two"><div><h3>Put the pressure sensor back</h3><p>The current plan dropped it. With it, the pump becomes a flow meter: its <a href="https://cdn.shopify.com/s/files/1/0632/3673/5225/files/Pump_E_Family_Data_Sheet.pdf">data sheet</a> gives the flow at each pressure, 5.8 ml/s at 6 bar and 4.3 at 9. Count strokes and you have pressure, flow and puck resistance from one sensor. It needs calibration, and holds only while the relief valve is closed.</p></div>
+<div><h3>Aim for 6 bar and a single-wall basket</h3><p>A 6 bar profile loses little flow. With a dual-wall basket the exit hole sets the resistance, so the machine would measure the basket and not your coffee.</p></div></div>
+<p class="note">Not covered yet: milk steaming, water treatment, exterior design, CAD, schematics, supplier quotes. Calculations and full decision list are in the repository under platform/C1.0.</p></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),css=v=>`var(--${v})`;
+$('lev').innerHTML=[['Amount of water','1:1 to 1:3 ratio',5.9],['Temperature','80 to 96 °C',1.5],['Flow','2.8 down to 1.0 ml/s',1.2],['Grind, with flow held','medium to fine espresso',0]].map(([a,b,v])=>`<div class="bar"><div><b>${a}</b><small>${b}</small></div><span><i style="width:${v/5.9*78}%"></i><b>${v?'+'+v+' points':'about 0'}</b></span></div>`).join('');
+const Q=(p,k)=>1.9*k*(1-(1-p/12)**4),P=(q,k)=>12*(1-(1-Math.min(q/(1.9*k),1))**.25);
+let last=true;const setv={p:9,f:1.6};
+function puck(){const s=$('puck'),W=s.clientWidth,H=330,L=46,B=44,T=16,Rr=W<500?14:120,pm=$('mP').checked,r=$('set');
+ if(pm!==last){r.min=pm?2:.8;r.max=pm?11:2.4;r.step=pm?.1:.05;r.value=pm?setv.p:setv.f;last=pm}
+ const v=+r.value;setv[pm?'p':'f']=v;const d=+$('var').value/100;
+ $('setL').textContent=pm?`Pressure held: ${v.toFixed(1)} bar`:`Flow held: ${v.toFixed(2)} g/s`;$('varL').textContent=`Grind difference: ±${Math.round(d*100)}% flow`;
+ const x=p=>L+p/12*(W-L-Rr),y=q=>H-B-q/2.6*(H-B-T),rows=[['Finer',1-d,'water'],['Yours',1,'hot'],['Coarser',1+d,'third']];
+ let h='';for(const q of[0,.5,1,1.5,2,2.5])h+=`<line x1="${L}" x2="${W-Rr}" y1="${y(q)}" y2="${y(q)}" stroke="var(--line)"/><text x="${L-8}" y="${y(q)+4}" text-anchor="end">${q}</text>`;
+ for(const p of[0,3,6,9,12])h+=`<text x="${x(p)}" y="${H-B+20}" text-anchor="middle">${p}</text>`;
+ h+=`<text x="${(L+W-Rr)/2}" y="${H-4}" text-anchor="middle">Pressure, bar</text><text x="${L+6}" y="${T}" >Flow, g/s</text>`;
+ h+=pm?`<line x1="${x(v)}" x2="${x(v)}" y1="${T+8}" y2="${H-B}" stroke="var(--ink)" stroke-dasharray="5 5"/>`:`<line x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ink)" stroke-dasharray="5 5"/>`;
+ let t='';rows.forEach(([n,k,c],i)=>{let a='';for(let p=0;p<=12.01;p+=.2)a+=(p?'L':'M')+x(p).toFixed(1)+' '+y(Q(Math.min(p,12),k)).toFixed(1);h+=`<path d="${a}" fill="none" stroke="var(--${c})" stroke-width="2.5"/>`;
+  const p=pm?v:Math.min(9,P(v,k)),q=Q(p,k);h+=`<circle cx="${x(p)}" cy="${y(q)}" r="7" fill="var(--${c})" stroke="var(--pale)" stroke-width="2"/>`;
+  if(Rr>50)h+=`<text class="k" x="${W-Rr+10}" y="${y(Q(12,k))+(d<.07?(1-i)*16:0)+4}">${n}</text>`;
+  t+=`<tr><td><span class="key" style="margin:0"><span style="--c:var(--${c})">${n}</span></span></td><td>${p.toFixed(1)} bar${!pm&&P(v,k)>9?' (cap)':''}</td><td>${q.toFixed(2)} g/s</td><td>${Math.round(36/q)} s</td></tr>`});
+ s.innerHTML=h;$('pt').tBodies[0].innerHTML=t}
+for(const i of['set','var','mP','mF'])$(i).addEventListener('input',puck);
+const D={hot:[93,93.1,92.9,92.9,92.9,92.8,93.2,93.1,93.1,93,93,92.9,92.9,92.8,92.8,92.8,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9,92.9],water:[99,99,86.4,84.6,82.8,81.1,91,93,94.6,94.3,95.1,94.4,94.1,94,93.9,93.9,93.8,93.8,93.7,93.7,93.6,93.6,93.5,93.4,93.4,93.3,93.2,93.2,93.1,93],third:[93,115.4,105.9,96.6,91.8,82.4,89.8,90,89.9,89.9,91.8,90.3,90.4,90.8,91.2,91.5,91.3,90.9,90.5,90.1,89.9,89.6,89.6,89.7,89.8,89.9,89.9,89.9,89.9,89.9]},N={hot:'Can + trim',water:'Thermoblock',third:'Inline'};
+let g;function therm(at){const s=$('therm'),W=s.clientWidth,H=330,L=46,B=44,T=16,R=14,x=t=>L+t/29*(W-L-R),y=v=>T+(120-v)/45*(H-B-T);g={x,L,R,W};
+ let h=`<rect x="${x(0)}" y="${T}" width="${x(5)-x(0)}" height="${H-B-T}" fill="var(--water)" opacity=".12"/><text x="${x(0)+6}" y="${T+16}">Fill</text>`;
+ for(const v of[80,90,100,110,120])h+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+ for(const t of[0,5,10,15,20,25])h+=`<text x="${x(t)}" y="${H-B+20}" text-anchor="middle">${t}</text>`;h+=`<text x="${(L+W-R)/2}" y="${H-4}" text-anchor="middle">Seconds into the shot</text><text x="${W-R}" y="${T+16}" text-anchor="end">Water at the group, °C</text>`;
+ if(at!=null)h+=`<line x1="${x(at)}" x2="${x(at)}" y1="${T}" y2="${H-B}" stroke="var(--soft)"/>`;
+ for(const k of['third','water','hot'])h+=`<path fill="none" stroke="var(--${k})" stroke-width="2.5" stroke-linejoin="round" d="${D[k].map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('')}"/>`+(at!=null?`<circle cx="${x(at)}" cy="${y(D[k][at])}" r="5" fill="var(--${k})"/>`:'');s.innerHTML=h}
+const tw=$('tw'),tip=tw.querySelector('.tip');
+tw.addEventListener('pointermove',e=>{const b=tw.getBoundingClientRect(),t=Math.max(0,Math.min(29,Math.round((e.clientX-b.left-g.L)/(g.W-g.L-g.R)*29)));therm(t);tip.innerHTML=`${t} s<br>`+Object.keys(D).map(k=>`${N[k]}: ${D[k][t].toFixed(1)} °C`).join('<br>');tip.style.display='block';const left=g.x(t)+14;tip.style.left=(left+170>g.W?g.x(t)-175:left)+'px';tip.style.top='90px'});
+tw.addEventListener('pointerleave',()=>{tip.style.display='none';therm()});
+const ro=new ResizeObserver(()=>{puck();therm()});ro.observe($('puck'));ro.observe($('therm'));
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input').forEach(e=>{was[e.id]=v(e)}));addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,v($(i))])}))},true);h?.ready(async d=>{await L;d._?.sort(([a])=>a[0]==='m'?-1:1).forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('input',{bubbles:true}))})})</script>
+</body></html>
