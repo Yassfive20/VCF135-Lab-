@@ -1,0 +1,17 @@
+{
+ "load_kN": 2.3778714795021143,
+ "grid 1.5 mm on ribs 2.5 x 8 mm": {
+  "grid_MPa": 60.0,
+  "rib_MPa": 141.91875,
+  "safety_grid": 3.5833333333333335,
+  "safety_rib": 1.5149513365922405,
+  "floor_blocked_by_ribs_pct": 25.0
+ },
+ "grid 1.5 mm on ribs 2.5 x 12 mm": {
+  "grid_MPa": 60.0,
+  "rib_MPa": 63.075,
+  "safety_grid": 3.5833333333333335,
+  "safety_rib": 3.4086405073325405,
+  "floor_blocked_by_ribs_pct": 25.0
+ }
+}
