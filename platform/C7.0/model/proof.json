@@ -1,0 +1,418 @@
+{
+ "use": {
+  "about 500 euro today: fixed 9 bar, stopped by eye": {
+   "extraction_pct": 22.061214508329655,
+   "strength_pct": 11.07879694407316,
+   "spread_extraction": 1.6577510069106745,
+   "spread_strength": 1.1390295062924898,
+   "same_cup_again_pct": 21.905,
+   "uneven_points": 4.029791515540255,
+   "coffee_left_behind_pct": 23.397660000000005,
+   "extraction_with_weak_spot": 21.36168352015053,
+   "extraction_without": 22.434501537448476,
+   "same_cup_weak_spot_pct": 21.540451214254922,
+   "seconds_10_90": [
+    19.718111933293343,
+    36.0230921779447
+   ]
+  },
+  "same, with a kitchen scale and care": {
+   "extraction_pct": 22.052254636094474,
+   "strength_pct": 11.035861146735881,
+   "spread_extraction": 1.5407744588172052,
+   "spread_strength": 0.7937744373510109,
+   "same_cup_again_pct": 43.0,
+   "uneven_points": 4.026975056012269,
+   "coffee_left_behind_pct": 23.400000000000002,
+   "extraction_with_weak_spot": 21.35861411728219,
+   "extraction_without": 22.436532561434923,
+   "same_cup_weak_spot_pct": 40.74333800841515,
+   "seconds_10_90": [
+    20.188596409590723,
+    35.388599627836655
+   ]
+  },
+  "top machine, fixed recipe, stops by weight": {
+   "extraction_pct": 23.109683750633494,
+   "strength_pct": 11.552868428137103,
+   "spread_extraction": 1.1504242508875917,
+   "spread_strength": 0.804681634047648,
+   "same_cup_again_pct": 47.515,
+   "uneven_points": 4.305334638910737,
+   "coffee_left_behind_pct": 23.400000000000006,
+   "extraction_with_weak_spot": 22.57651905598992,
+   "extraction_without": 23.394193612609158,
+   "same_cup_weak_spot_pct": 45.36571346457824,
+   "seconds_10_90": [
+    32.08143754893401,
+    40.52916351476429
+   ]
+  },
+  "top machine, expert: weighs, adapts, uses paper": {
+   "extraction_pct": 24.50898465288449,
+   "strength_pct": 12.257129594791921,
+   "spread_extraction": 0.9298899384867949,
+   "spread_strength": 0.4887096672649737,
+   "same_cup_again_pct": 79.17,
+   "uneven_points": 1.935073921569927,
+   "coffee_left_behind_pct": 15.75054,
+   "extraction_with_weak_spot": 24.08628566519649,
+   "extraction_without": 24.734547282692077,
+   "same_cup_weak_spot_pct": 88.9926713608277,
+   "seconds_10_90": [
+    32.21263284206631,
+    41.852100508719076
+   ]
+  },
+  "ours: weighs, adapts, paper": {
+   "extraction_pct": 24.516611297394945,
+   "strength_pct": 12.26116691748927,
+   "spread_extraction": 0.9588425494537749,
+   "spread_strength": 0.495908129413782,
+   "same_cup_again_pct": 78.91,
+   "uneven_points": 1.9334875037147765,
+   "coffee_left_behind_pct": 15.73533,
+   "extraction_with_weak_spot": 24.094571920389214,
+   "extraction_without": 24.74182194263556,
+   "same_cup_weak_spot_pct": 88.11610863629832,
+   "seconds_10_90": [
+    31.72566711811788,
+    42.295601073383764
+   ]
+  }
+ },
+ "break_it": {
+  "as designed": {
+   "extraction_pct": 24.516611297394945,
+   "strength_pct": 12.26116691748927,
+   "spread_extraction": 0.9588425494537749,
+   "spread_strength": 0.495908129413782,
+   "same_cup_again_pct": 78.91,
+   "uneven_points": 1.9334875037147765,
+   "coffee_left_behind_pct": 15.73533,
+   "extraction_with_weak_spot": 24.094571920389214,
+   "extraction_without": 24.74182194263556,
+   "same_cup_weak_spot_pct": 88.11610863629832,
+   "seconds_10_90": [
+    31.72566711811788,
+    42.295601073383764
+   ]
+  },
+  "paper does nothing": {
+   "extraction_pct": 23.340016826510837,
+   "strength_pct": 11.67268400510074,
+   "spread_extraction": 0.9625980134101988,
+   "spread_strength": 0.4950089894425905,
+   "same_cup_again_pct": 77.91,
+   "uneven_points": 4.365754102330775,
+   "coffee_left_behind_pct": 23.400000000000006,
+   "extraction_with_weak_spot": 22.91109454975458,
+   "extraction_without": 23.568900357217586,
+   "same_cup_weak_spot_pct": 88.38913637016813,
+   "seconds_10_90": [
+    32.101588599297486,
+    43.051207046084436
+   ]
+  },
+  "grind rule only half right": {
+   "extraction_pct": 24.3856170002659,
+   "strength_pct": 12.19563878971763,
+   "spread_extraction": 1.058800898577418,
+   "spread_strength": 0.5438879518490722,
+   "same_cup_again_pct": 73.52,
+   "uneven_points": 1.913340226475504,
+   "coffee_left_behind_pct": 15.489630000000002,
+   "extraction_with_weak_spot": 23.90865616541934,
+   "extraction_without": 24.640135093180337,
+   "same_cup_weak_spot_pct": 78.18652105187527,
+   "seconds_10_90": [
+    31.523388563593763,
+    39.91101907069549
+   ]
+  },
+  "grind rule useless": {
+   "extraction_pct": 24.275780863951752,
+   "strength_pct": 12.140700209197288,
+   "spread_extraction": 1.1637047216008025,
+   "spread_strength": 0.5948103017259456,
+   "same_cup_again_pct": 65.61,
+   "uneven_points": 1.8956082679194293,
+   "coffee_left_behind_pct": 15.240420000000002,
+   "extraction_with_weak_spot": 23.751910583798942,
+   "extraction_without": 24.55533099657834,
+   "same_cup_weak_spot_pct": 65.0093404224745,
+   "seconds_10_90": [
+    30.808633149162794,
+    39.787537898133856
+   ]
+  },
+  "grind rule backwards": {
+   "extraction_pct": 24.292603036006774,
+   "strength_pct": 12.149077268352244,
+   "spread_extraction": 1.4289017301684697,
+   "spread_strength": 0.7244299378612133,
+   "same_cup_again_pct": 54.995000000000005,
+   "uneven_points": 1.8911430960677538,
+   "coffee_left_behind_pct": 15.153840000000002,
+   "extraction_with_weak_spot": 23.67515256076858,
+   "extraction_without": 24.622089874223366,
+   "same_cup_weak_spot_pct": 53.21166834315275,
+   "seconds_10_90": [
+    29.08440753419871,
+    43.600567014550194
+   ]
+  },
+  "paper and rule both fail": {
+   "extraction_pct": 23.103032430474993,
+   "strength_pct": 11.554134974481556,
+   "spread_extraction": 1.1652756974732728,
+   "spread_strength": 0.5932385903684098,
+   "same_cup_again_pct": 65.05499999999999,
+   "uneven_points": 4.304554445742568,
+   "coffee_left_behind_pct": 23.400000000000006,
+   "extraction_with_weak_spot": 22.572121248629397,
+   "extraction_without": 23.386339762310246,
+   "same_cup_weak_spot_pct": 65.84279350481391,
+   "seconds_10_90": [
+    30.869064006317032,
+    41.114836675068226
+   ]
+  }
+ },
+ "other_habits": [
+  [
+   0.1,
+   0.1,
+   0.3,
+   43.9,
+   86.82,
+   94.12
+  ],
+  [
+   0.1,
+   0.1,
+   1.0,
+   36.559999999999995,
+   65.72,
+   92.22
+  ],
+  [
+   0.1,
+   0.1,
+   1.6,
+   29.220000000000002,
+   47.86,
+   89.36
+  ],
+  [
+   0.1,
+   0.25,
+   0.3,
+   25.64,
+   63.68000000000001,
+   78.0
+  ],
+  [
+   0.1,
+   0.25,
+   1.0,
+   21.740000000000002,
+   46.2,
+   77.53999999999999
+  ],
+  [
+   0.1,
+   0.25,
+   1.6,
+   17.94,
+   32.54,
+   76.92
+  ],
+  [
+   0.1,
+   0.4,
+   0.3,
+   17.82,
+   46.88,
+   67.96
+  ],
+  [
+   0.1,
+   0.4,
+   1.0,
+   15.02,
+   33.1,
+   68.04
+  ],
+  [
+   0.1,
+   0.4,
+   1.6,
+   12.22,
+   23.46,
+   67.32000000000001
+  ],
+  [
+   0.35,
+   0.1,
+   0.3,
+   39.26,
+   84.32,
+   92.80000000000001
+  ],
+  [
+   0.35,
+   0.1,
+   1.0,
+   33.54,
+   63.239999999999995,
+   91.14
+  ],
+  [
+   0.35,
+   0.1,
+   1.6,
+   27.1,
+   45.92,
+   89.08
+  ],
+  [
+   0.35,
+   0.25,
+   0.3,
+   25.0,
+   63.42,
+   78.82000000000001
+  ],
+  [
+   0.35,
+   0.25,
+   1.0,
+   21.46,
+   46.32,
+   78.75999999999999
+  ],
+  [
+   0.35,
+   0.25,
+   1.6,
+   17.82,
+   32.62,
+   77.72
+  ],
+  [
+   0.35,
+   0.4,
+   0.3,
+   17.64,
+   48.0,
+   69.26
+  ],
+  [
+   0.35,
+   0.4,
+   1.0,
+   15.120000000000001,
+   34.42,
+   68.58
+  ],
+  [
+   0.35,
+   0.4,
+   1.6,
+   12.22,
+   24.279999999999998,
+   68.46
+  ],
+  [
+   0.6,
+   0.1,
+   0.3,
+   39.300000000000004,
+   85.96000000000001,
+   93.0
+  ],
+  [
+   0.6,
+   0.1,
+   1.0,
+   33.379999999999995,
+   65.44,
+   91.74
+  ],
+  [
+   0.6,
+   0.1,
+   1.6,
+   27.22,
+   47.339999999999996,
+   89.96
+  ],
+  [
+   0.6,
+   0.25,
+   0.3,
+   25.6,
+   66.16,
+   80.9
+  ],
+  [
+   0.6,
+   0.25,
+   1.0,
+   22.3,
+   49.519999999999996,
+   80.5
+  ],
+  [
+   0.6,
+   0.25,
+   1.6,
+   18.32,
+   35.42,
+   79.64
+  ],
+  [
+   0.6,
+   0.4,
+   0.3,
+   18.34,
+   49.559999999999995,
+   70.38
+  ],
+  [
+   0.6,
+   0.4,
+   1.0,
+   16.02,
+   36.22,
+   70.19999999999999
+  ],
+  [
+   0.6,
+   0.4,
+   1.6,
+   13.320000000000002,
+   25.66,
+   69.42
+  ]
+ ],
+ "lead_points": {
+  "over 500 euro machine": [
+   50.13999999999999,
+   55.660000000000004,
+   62.739999999999995
+  ],
+  "over top machine with a fixed recipe": [
+   7.039999999999992,
+   31.33999999999999,
+   45.1
+  ]
+ },
+ "test_power": {
+  "real gain 0.0 points": 4.73,
+  "real gain 0.75 points": 48.715,
+  "real gain 1.5 points": 94.405,
+  "real gain 2.1 points": 99.79
+ }
+}

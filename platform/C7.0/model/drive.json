@@ -1,0 +1,206 @@
+{
+ "cup": {
+  "piston, 0.3 % flow error": {
+   "extraction_pct": 24.508960629584067,
+   "strength_pct": 12.257117787165072,
+   "spread_extraction": 0.9299325444979821,
+   "spread_strength": 0.48873613998591253,
+   "same_cup_again_pct": 79.145,
+   "uneven_points": 1.9345528598874036,
+   "coffee_left_behind_pct": 15.749370000000004,
+   "extraction_with_weak_spot": 24.08635616416455,
+   "extraction_without": 24.734472819972417,
+   "same_cup_weak_spot_pct": 88.93519183790775,
+   "seconds_10_90": [
+    32.21947431642722,
+    41.851823414689306
+   ]
+  },
+  "pump, strokes counted, 3 % (Decent's claim)": {
+   "extraction_pct": 24.50970276826025,
+   "strength_pct": 12.257485940390534,
+   "spread_extraction": 0.93538392444693,
+   "spread_strength": 0.4912711416945363,
+   "same_cup_again_pct": 79.265,
+   "uneven_points": 1.9349691432870788,
+   "coffee_left_behind_pct": 15.734160000000003,
+   "extraction_with_weak_spot": 24.08855898409962,
+   "extraction_without": 24.73443550301785,
+   "same_cup_weak_spot_pct": 88.4466158930881,
+   "seconds_10_90": [
+    32.09150074190732,
+    41.984198228231456
+   ]
+  },
+  "pump with a simple flow meter, 15 %": {
+   "extraction_pct": 24.538464490761655,
+   "strength_pct": 12.271815075440772,
+   "spread_extraction": 1.0696326544598385,
+   "spread_strength": 0.5544740085686527,
+   "same_cup_again_pct": 68.745,
+   "uneven_points": 1.9351420828459835,
+   "coffee_left_behind_pct": 15.707250000000004,
+   "extraction_with_weak_spot": 24.122362896169644,
+   "extraction_without": 24.760506588512268,
+   "same_cup_weak_spot_pct": 70.95847104469033,
+   "seconds_10_90": [
+    29.94586548778468,
+    44.63523740795189
+   ]
+  }
+ },
+ "seeds": [
+  [
+   80.22500000000001,
+   80.075
+  ],
+  [
+   79.7,
+   79.325
+  ],
+  [
+   79.0,
+   78.60000000000001
+  ],
+  [
+   79.475,
+   79.225
+  ],
+  [
+   78.10000000000001,
+   78.125
+  ],
+  [
+   77.85,
+   77.525
+  ],
+  [
+   79.27499999999999,
+   79.825
+  ],
+  [
+   79.2,
+   79.325
+  ],
+  [
+   78.175,
+   78.2
+  ],
+  [
+   78.975,
+   78.675
+  ]
+ ],
+ "pump": {
+  "0 bar": {
+   "max_ml_s": 10.833333333333334,
+   "one_stroke_ml": 0.21666666666666667
+  },
+  "5 bar": {
+   "max_ml_s": 7.12962962962963,
+   "one_stroke_ml": 0.1425925925925926
+  },
+  "9 bar": {
+   "max_ml_s": 4.166666666666667,
+   "one_stroke_ml": 0.08333333333333334
+  }
+ },
+ "fill_27_ml_s": {
+  "one pump": 2.675229357798165,
+  "two pumps": 1.3376146788990826,
+  "piston at 8 ml/s": 3.375
+ },
+ "heater_reach_C": {
+  "350 W at 1.6 ml/s": 52.207637231503575
+ },
+ "free_mm_above_coffee": {
+  "15 g basket": {
+   "with its own dose": 10.645307270494982,
+   "2 g less": 12.15926630109565
+  },
+  "18 g basket": {
+   "with its own dose": 10.57436872459398,
+   "2 g less": 12.088327755194648
+  },
+  "20 g basket": {
+   "with its own dose": 10.860409693993311,
+   "2 g less": 12.37436872459398
+  },
+  "22 g basket": {
+   "with its own dose": 11.346450663392641,
+   "2 g less": 12.860409693993311
+  },
+  "25 g basket": {
+   "with its own dose": 11.075512117491638,
+   "2 g less": 12.589471148092308
+  },
+  "12 g in the 15 g basket": 12.916245816395985
+ },
+ "cost": {
+  "parts": {
+   "piston": {
+    "motor, driver, screw, cylinder, seals, belt (C1.0)": [
+     60,
+     75
+    ],
+    "valve block with sloped bores": [
+     15,
+     25
+    ]
+   },
+   "pump": {
+    "two vibration pumps and mounts": [
+     16,
+     24
+    ],
+    "pulse damper, relief valve, drive electronics": [
+     12,
+     18
+    ],
+    "simple valve block": [
+     8,
+     12
+    ]
+   }
+  },
+  "total": {
+   "piston": [
+    75,
+    100
+   ],
+   "pump": [
+    36,
+    54
+   ]
+  },
+  "saving": [
+   39,
+   46
+  ],
+  "price_20000_a_year": {
+   "piston (C6.0)": [
+    480.0,
+    618.4615384615385
+   ],
+   "pump": [
+    429.5999999999999,
+    559.0153846153846
+   ]
+  },
+  "price_1000_a_year": {
+   "piston (C6.0)": [
+    730.0,
+    950.0
+   ],
+   "pump": [
+    652.0,
+    858.0
+   ]
+  },
+  "kg_saved": 2.3000000000000003
+ },
+ "paper_eur_per_year_3_shots_a_day": [
+  21.900000000000002,
+  54.75
+ ]
+}

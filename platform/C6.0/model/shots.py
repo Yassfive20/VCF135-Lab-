@@ -13,18 +13,19 @@ def EY(w, t):
     w = np.clip(w, ws[0], ws[-1]); t = np.clip(t, ts[0], ts[-1]); i = np.clip(np.searchsorted(ws, w)-1, 0, len(ws)-2); j = np.clip(np.searchsorted(ts, t)-1, 0, len(ts)-2)
     a = (np.log(w)-np.log(ws[i]))/(np.log(ws[i+1])-np.log(ws[i])); b = (t-ts[j])/(ts[j+1]-ts[j]); return (1-a)*(1-b)*TAB[i, j]+a*(1-b)*TAB[i+1, j]+(1-a)*b*TAB[i, j+1]+a*b*TAB[i+1, j+1]
 rimshare = lambda n: ep.O["18 g | "+n]["rim_share_of_water_pct"]/100
-def shots(brew="flow", floor="normal basket", heal=0., taste=False, read=False, slow=False, soak=10., N=4000, seed=7, weak_p=.35, grind=.25, patch=.20):
+def shots(brew="flow", floor="normal basket", heal=0., taste=False, read=False, slow=False, soak=10., N=4000, seed=7, weak_p=.35, grind=.25, patch=.20, flow_err=0., read_err=.05, dose_sd=.15, end_sd=.7, scale=False, rule=.75, off=0.):          # last line of settings: used by C7.0
     r = np.random.default_rng(seed); g = r.normal(0, grind, N); weak = r.random(N) < weak_p; con = np.where(weak, np.exp(r.uniform(np.log(3), np.log(10), N)), 1.)
     mass = np.array([.234]+[.736/6]*6+[.03]); c = np.ones((N, 8)); rs = rimshare(floor); c[:, 0] = rs/(1-rs)*(1-.234)/.234
     c[:, 1:7] = np.exp(patch*r.normal(size=(N, 6))); c[:, 7] = con; c[:, 1:] = np.exp(np.log(c[:, 1:])*(1-heal))                    # heal: share of the unevenness closed by swelling behind a shut tap [unknown]
-    K = (c*mass).sum(1)*np.exp(-g); dose = D+r.normal(0, .15, N); end = r.normal(0, .7, N); noise = np.exp(r.normal(0, .03, N)); share = c/(c*mass).sum(1)[:, None]
+    g = g+off; K = (c*mass).sum(1)*np.exp(-g); dose = D+r.normal(0, dose_sd, N); end = r.normal(0, end_sd, N); K = K*D/dose if dose_sd != .15 else K; noise = np.exp(r.normal(0, .03, N)); share = c/(c*mass).sum(1)[:, None]
     full = QC*K*FP(9.); Q = full if brew == "9 bar" else np.minimum(1.6, full); fine = np.exp(.6*g)
     def cup(W, Q): t = W/Q+soak; e = EY(share*(W/dose)[:, None], (t*fine)[:, None]); return (e*mass).sum(1), e, t
     if read:                                                                                                                          # pressure while filling tells how tight the puck is; coarse coffee gets more time, fine coffee less
-        tight = np.log(np.median(K)/K)+r.normal(0, .05, N); Q = np.clip(Q*np.exp(.75*np.clip(tight, -.6, .6)), .8, 2.4); Q = np.minimum(Q, full)
+        tight = np.log(np.median(K)/K)+r.normal(0, read_err, N); Q = np.clip(Q*np.exp(rule*np.clip(tight, -.6, .6)), .8, 2.4); Q = np.minimum(Q, full)
+    if flow_err: Q = Q*np.exp(np.random.default_rng(seed+1).normal(0, flow_err, N))
     if slow:                                                                                                                          # behind on strength half-way: finish slower
         e0, _, _ = cup(np.full(N, W0), Q); Q = np.where(e0*noise < np.median(e0)-.5, Q*.6, Q)
-    W = W0+end; e, loc, t = cup(W, Q); ref_e = np.median(e); ref_s = ref_e*D/W0
+    W = W0*(dose/D if scale else 1)+end; e, loc, t = cup(W, Q); ref_e = np.median(e); ref_s = ref_e*D/W0
     if taste:                                                                                                                         # stop where strength and extraction together come closest to the cup the user liked
         best = np.full(N, 9e9); Wb = W.copy()
         for x in np.arange(30., 46.1, .5):

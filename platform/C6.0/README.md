@@ -1,5 +1,7 @@
 # Espresso machine C6.0: better coffee by fixing the puck, at a third of the price
 
+> **Superseded in part by [C7.0](../C7.0/README.md):** normal baskets with paper replace the ribbed basket; pumps are proposed instead of the piston.
+
 25 December 2026. Concept, nothing built. Builds on [C5.1](../C5.1/README.md); layout, piston, tank, heating and steam stay as they are.
 Tags: **M** measured by others, **C** calculated, **S** simulated, **A** assumption, **E** my estimate.
 
