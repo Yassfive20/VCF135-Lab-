@@ -1,0 +1,38 @@
+{
+ "flow_signal": {
+  "scale_error_g_s": {
+   "0.5s window": 0.23904572186687872,
+   "1.0s window": 0.09534625892455922,
+   "2.0s window": 0.03603749850782236
+  },
+  "scale_delay_s": {
+   "0.5s window": 0.71,
+   "1.0s window": 0.96,
+   "2.0s window": 1.46
+  },
+  "piston_ml_per_motor_step": 0.019006635554218252,
+  "first_drop_after_s": "5 to 10: until then the scale reads nothing"
+ },
+ "new_bag": {
+  "fixed pressure, user moves one click by shot time": {
+   "median_first_good_shot": 4.0,
+   "90pct_have_one_by": 10.0,
+   "good_of_first_5": 2.0495,
+   "good_of_12": 6.9987
+  },
+  "holds the flow, phone gives the number of clicks": {
+   "median_first_good_shot": 2.0,
+   "90pct_have_one_by": 4.0,
+   "good_of_first_5": 3.4704,
+   "good_of_12": 9.26575
+  }
+ },
+ "same_without_wider_tolerance": {
+  "phone gives the number of clicks": {
+   "median_first_good_shot": 2.0,
+   "90pct_have_one_by": 5.0,
+   "good_of_first_5": 2.84105,
+   "good_of_12": 8.1621
+  }
+ }
+}

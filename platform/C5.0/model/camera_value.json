@@ -1,0 +1,215 @@
+{
+ "in_shot": {
+  "loose": {
+   "fixed 9 bar": {
+    "time_s": 18.150000000000123,
+    "mean_bar": 9.0,
+    "end_bar": 9.0,
+    "share_of_water_through_spot_pct": 16.762931544883607,
+    "extraction_pct": 18.741759622948955,
+    "strength_pct": 9.363860943947863,
+    "cup_g": 40.029982792647736
+   },
+   "fixed 6 bar": {
+    "time_s": 19.550000000000143,
+    "mean_bar": 6.0,
+    "end_bar": 6.0,
+    "share_of_water_through_spot_pct": 15.721230284279738,
+    "extraction_pct": 18.820437233219675,
+    "strength_pct": 9.391490385155603,
+    "cup_g": 40.079766813087886
+   },
+   "piston holds the flow, no camera": {
+    "time_s": 25.00000000000022,
+    "mean_bar": 3.411343943713075,
+    "end_bar": 3.2907413968609944,
+    "share_of_water_through_spot_pct": 15.0503986890746,
+    "extraction_pct": 18.854245138709974,
+    "strength_pct": 9.427122569354879,
+    "cup_g": 40.00000000000046
+   },
+   "camera sees it at 6 s, then 2 bar": {
+    "time_s": 33.00000000000026,
+    "mean_bar": 2.2754188846620136,
+    "end_bar": 2.0,
+    "share_of_water_through_spot_pct": 14.886860294057055,
+    "extraction_pct": 18.86795343774393,
+    "strength_pct": 9.429320483798644,
+    "cup_g": 40.019752155338544
+   },
+   "camera sees it at 6 s, then half the flow": {
+    "time_s": 43.94999999999964,
+    "mean_bar": 1.6048394115924758,
+    "end_bar": 1.283643046024281,
+    "share_of_water_through_spot_pct": 14.816715531422208,
+    "extraction_pct": 18.869822818648277,
+    "strength_pct": 9.434911409323888,
+    "cup_g": 40.00000000000106
+   },
+   "camera sees it at 6 s, then 9 bar": {
+    "time_s": 19.800000000000146,
+    "mean_bar": 7.3201425855478,
+    "end_bar": 9.0,
+    "share_of_water_through_spot_pct": 16.03831667909662,
+    "extraction_pct": 18.78807250902253,
+    "strength_pct": 9.3929843231145,
+    "cup_g": 40.00447964719445
+   },
+   "piston holds the flow, 12 g more water": {
+    "time_s": 32.50000000000029,
+    "mean_bar": 3.3750220882338167,
+    "end_bar": 3.21761907951759,
+    "share_of_water_through_spot_pct": 15.573461097198342,
+    "extraction_pct": 20.10938794324437,
+    "strength_pct": 7.734379978170882,
+    "cup_g": 52.000000000000206
+   }
+  },
+  "hole": {
+   "fixed 9 bar": {
+    "time_s": 16.300000000000097,
+    "mean_bar": 9.0,
+    "end_bar": 9.0,
+    "share_of_water_through_spot_pct": 25.230124879409093,
+    "extraction_pct": 18.088316838337313,
+    "strength_pct": 9.039442630022386,
+    "cup_g": 40.02086761026884
+   },
+   "fixed 6 bar": {
+    "time_s": 18.900000000000134,
+    "mean_bar": 6.0,
+    "end_bar": 6.0,
+    "share_of_water_through_spot_pct": 18.448271268630997,
+    "extraction_pct": 18.62406678011924,
+    "strength_pct": 9.302062897156965,
+    "cup_g": 40.04287433019057
+   },
+   "piston holds the flow, no camera": {
+    "time_s": 25.05000000000022,
+    "mean_bar": 3.508493270664694,
+    "end_bar": 3.4013415459689895,
+    "share_of_water_through_spot_pct": 13.703124270698174,
+    "extraction_pct": 18.95403750201133,
+    "strength_pct": 9.458102545913887,
+    "cup_g": 40.07999999999979
+   },
+   "camera sees it at 6 s, then 2 bar": {
+    "time_s": 34.1000000000002,
+    "mean_bar": 2.281974833996373,
+    "end_bar": 2.0,
+    "share_of_water_through_spot_pct": 11.958175311393504,
+    "extraction_pct": 19.054792753825534,
+    "strength_pct": 9.525207873007858,
+    "cup_g": 40.00919036700967
+   },
+   "camera sees it at 6 s, then half the flow": {
+    "time_s": 43.99999999999964,
+    "mean_bar": 1.6845332864032685,
+    "end_bar": 1.3661344282986647,
+    "share_of_water_through_spot_pct": 11.314023893384437,
+    "extraction_pct": 19.098642771346068,
+    "strength_pct": 9.53978160406952,
+    "cup_g": 40.03999999999767
+   },
+   "camera sees it at 6 s, then 9 bar": {
+    "time_s": 18.400000000000126,
+    "mean_bar": 7.220942491265017,
+    "end_bar": 9.0,
+    "share_of_water_through_spot_pct": 22.3043039052651,
+    "extraction_pct": 18.3358563430941,
+    "strength_pct": 9.15227292862772,
+    "cup_g": 40.06842122406713
+   },
+   "piston holds the flow, 12 g more water": {
+    "time_s": 32.55000000000029,
+    "mean_bar": 3.476276373116757,
+    "end_bar": 3.3363948590699692,
+    "share_of_water_through_spot_pct": 14.15046977747215,
+    "extraction_pct": 20.182872426161204,
+    "strength_pct": 7.7507190576656635,
+    "cup_g": 52.07999999999952
+   }
+  },
+  "no weak spot": {
+   "time_s": 25.00000000000022,
+   "mean_bar": 4.435572990478779,
+   "end_bar": 4.435562035315797,
+   "share_of_water_through_spot_pct": 0.000596874486651042,
+   "extraction_pct": 19.48946617704904,
+   "strength_pct": 9.744733088524448,
+   "cup_g": 40.00000000000029
+  }
+ },
+ "gain_points": {
+  "piston flow control over fixed 9 bar": [
+   0.10862212364130741,
+   0.8492153138260932,
+   3.1763251133715293
+  ],
+  "camera pressure cut over piston alone": [
+   0.028730189304500442,
+   0.09910178098235889,
+   0.1420542736282826
+  ]
+ },
+ "home": {
+  "nothing extra": {
+   "good_of_first_10": 4.146166666666667,
+   "good_of_shots_31_to_40": 6.4105,
+   "good_of_40": 21.8555,
+   "wrong_grind_changes_in_40": 4.070666666666667
+  },
+  "camera only": {
+   "good_of_first_10": 4.9415,
+   "good_of_shots_31_to_40": 8.021333333333333,
+   "good_of_40": 27.3965,
+   "wrong_grind_changes_in_40": 0.8596666666666667
+  },
+  "needle tool and level tamper only": {
+   "good_of_first_10": 6.360333333333333,
+   "good_of_shots_31_to_40": 7.883,
+   "good_of_40": 29.252666666666666,
+   "wrong_grind_changes_in_40": 2.199333333333333
+  },
+  "tools and camera": {
+   "good_of_first_10": 6.7251666666666665,
+   "good_of_shots_31_to_40": 8.545166666666667,
+   "good_of_40": 31.53783333333333,
+   "wrong_grind_changes_in_40": 0.5028333333333334
+  },
+  "tools, and advice waits for two shots that agree": {
+   "good_of_first_10": 5.6865,
+   "good_of_shots_31_to_40": 8.165333333333333,
+   "good_of_40": 29.487333333333332,
+   "wrong_grind_changes_in_40": 0.4766666666666667
+  },
+  "tools, waiting and camera": {
+   "good_of_first_10": 5.847666666666667,
+   "good_of_shots_31_to_40": 8.636666666666667,
+   "good_of_40": 30.945833333333333,
+   "wrong_grind_changes_in_40": 0.10666666666666667
+  }
+ },
+ "home_if_advice_teaches": {
+  "0% fewer faults per message": {
+   "camera only": 21.031833333333335,
+   "tools only": 28.648,
+   "tools and camera": 29.695666666666668
+  },
+  "5% fewer faults per message": {
+   "camera only": 25.1385,
+   "tools only": 28.950666666666667,
+   "tools and camera": 30.75583333333333
+  },
+  "10% fewer faults per message": {
+   "camera only": 27.3965,
+   "tools only": 29.252666666666666,
+   "tools and camera": 31.53783333333333
+  },
+  "20% fewer faults per message": {
+   "camera only": 29.993,
+   "tools only": 29.747666666666667,
+   "tools and camera": 32.62083333333333
+  }
+ }
+}

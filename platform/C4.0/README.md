@@ -1,5 +1,7 @@
 # Espresso machine C4.0: watch the coffee from below, wet it evenly from above
 
+> **Superseded in part by [C5.0](../C5.0/README.md):** the camera leaves the product and stays on the test rig. Its added value during and between shots was assessed there. The water group is unchanged.
+
 25 December 2026. Concept, nothing built. Builds on C1.0 to [C3.0](../C3.0/README.md); where they differ, this file wins. Calculations: `python3 model/see_and_wet.py --check`.
 Tags: **C** calculated here, **A** assumption, **E** my estimate, **S** simulated: ranks designs, does not predict field accuracy.
 
