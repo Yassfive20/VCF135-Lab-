@@ -3,6 +3,25 @@
 25 December 2026. Concept, nothing built. Builds on [C7.0](../C7.0/README.md).
 Tags: **M** measured by others, **C** calculated, **S** simulated, **A** assumption, **E** my estimate, no quotes.
 
+> **Withdrawn the same day. Do not build from sections 1 to 6.** The press is dropped from both prototypes.
+>
+> 1. **It was not new.** C3.0 had a motor-driven plate that tamped, held and squeezed. C4.0 dropped it for lack of evidence (C34). This document brought it back without saying so. The pending application CN120529852A was also already known from C3.0, so the last line of section 7 is wrong.
+> 2. **The evidence has not changed.** Tamping pressure had no detectable effect on extraction in a peer-reviewed study (Kuhn 2017, abstract only). No published test of pressing during a shot was found.
+> 3. **The model was too kind.** It let the crack tighten together with the coffee around it. An open hole does not. Then the press squeezes the good coffee and **sends more water into the hole** (C):
+>
+> |Water|Press|Water through the hole|
+> |---|---|---|
+> |6 bar|none|24 %|
+> |3 bar|none|18 %|
+> |1.5 bar|none|15 %|
+> |6 bar|2 bar|**39 %**|
+> |6 bar|3 bar|**49 %**|
+>
+> At 3 bar of press, two thirds of the hole must close just to break even with no press at 6 bar, and about four fifths to match simply lowering the water to 1.5 bar.
+> 4. **"No pump can change how the water divides" is wrong for an open hole.** Less pressure lowers its share, as C5.0 already said. A pump or a piston can do that.
+>
+> The simulated 99 % for cracked shots is therefore not valid. **What stays:** two prototypes A (pump) and B (piston), normal baskets, paper, the passive screen on a light spring from C7.0, and dropping the water pressure when a crack opens.
+
 ## 1 · Decisions
 
 |ID|Decision|Status|
