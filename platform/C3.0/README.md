@@ -1,5 +1,7 @@
 # Espresso machine C3.0: driven plate and a complete feedback loop
 
+> **Superseded in part by [C4.0](../C4.0/README.md):** the motor plate is dropped and the camera moves below the basket. Section 4 understates the camera, because it assumed every channel starts suddenly.
+
 25 December 2026. Concept, nothing built. Builds on [C1.0](../C1.0/README.md) and [C2.0](../C2.0/README.md); where they differ, this file wins. Calculations: `python3 model/feedback.py --check`, output in `model/results.json`.
 Tags: **C** calculated here, **A** assumption, **E** my estimate, **S** simulated from assumptions: ranks designs, does not predict cups.
 

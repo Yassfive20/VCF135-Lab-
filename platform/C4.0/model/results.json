@@ -1,0 +1,106 @@
+{
+ "view_pct_of_underside_outside_cone": {
+  "one camera, usual 10 mm handle ring": 76.58015267175573,
+  "one camera, 2 mm ring": 86.55562165377752,
+  "two cameras at 35 deg each side, 2 mm ring": 99.30639324487333,
+  "two cameras, 85 mm cup": 99.0072202166065,
+  "two cameras, 110 mm mug": 80.09606724707295,
+  "two cameras, first drops (no cone yet)": 100.0
+ },
+ "optics": {
+  "distance_mm": 134.35028842544403,
+  "elevation_deg": 45.0,
+  "px_per_mm_1600px_60deg": 10.31364102224496,
+  "clearance_mm": 150
+ },
+ "lane": {
+  "1pct_area_x10": {
+   "total_flow_change_pct": 9.0,
+   "local_flow_vs_neighbours": 10,
+   "share_of_water_pct": 9.174311926605505,
+   "looks_like_grind_coarser_by_clicks_of_12pct": 0.7181474686754368
+  },
+  "2pct_area_x5": {
+   "total_flow_change_pct": 8.0,
+   "local_flow_vs_neighbours": 5,
+   "share_of_water_pct": 9.25925925925926,
+   "looks_like_grind_coarser_by_clicks_of_12pct": 0.6413420094677367
+  },
+  "5pct_area_x5": {
+   "total_flow_change_pct": 20.0,
+   "local_flow_vs_neighbours": 5,
+   "share_of_water_pct": 20.833333333333336,
+   "looks_like_grind_coarser_by_clicks_of_12pct": 1.5193463066162882
+  },
+  "5pct_area_x3": {
+   "total_flow_change_pct": 10.0,
+   "local_flow_vs_neighbours": 3,
+   "share_of_water_pct": 13.636363636363635,
+   "looks_like_grind_coarser_by_clicks_of_12pct": 0.7942514983693745
+  }
+ },
+ "name_the_cause": {
+  "pressure, piston and scale": {
+   "right_cause_pct": 86.04,
+   "channels_found_pct": 59.56809387092748,
+   "false_channel_alarm_pct": 6.333427115570977,
+   "channel_called_coarse_or_fine_pct": 7.751841218324803
+  },
+  "plus camera from below": {
+   "right_cause_pct": 95.645,
+   "channels_found_pct": 89.22305764411027,
+   "false_channel_alarm_pct": 1.1461586508432229,
+   "channel_called_coarse_or_fine_pct": 1.992481203007519
+  }
+ },
+ "fill_head_start_s": {
+  "1mm_2ml_s": 1.3439144323434586,
+  "1mm_5ml_s": 0.5375657729373835,
+  "1mm_8ml_s": 0.33597860808586466,
+  "2mm_2ml_s": 2.6878288646869173,
+  "2mm_5ml_s": 1.075131545874767,
+  "2mm_8ml_s": 0.6719572161717293,
+  "5mm_2ml_s": 6.719572161717293,
+  "5mm_5ml_s": 2.6878288646869173,
+  "5mm_8ml_s": 1.6798930404293233,
+  "8mm_2ml_s": 10.75131545874767,
+  "8mm_5ml_s": 4.300526183499068,
+  "8mm_8ml_s": 2.6878288646869173
+ },
+ "after_flooding": {
+  "pressure_difference_across_2mm_water_gap_Pa": 0.07400704853773134,
+  "across_1p7mm_contact_screen_Pa": 290.2237197558091,
+  "brew_pressure_Pa": 600000.0
+ },
+ "manifold": {
+  "120x0.4mm_at_2ml_s": {
+   "hole_drop_Pa": 22.079625854247947,
+   "surface_tension_Pa": 600.0,
+   "jet_m_s": 0.1326291192432461
+  },
+  "120x0.4mm_at_8ml_s": {
+   "hole_drop_Pa": 353.27401366796715,
+   "surface_tension_Pa": 600.0,
+   "jet_m_s": 0.5305164769729844
+  },
+  "120x0.25mm_at_2ml_s": {
+   "hole_drop_Pa": 144.70103599839942,
+   "surface_tension_Pa": 960.0,
+   "jet_m_s": 0.3395305452627101
+  },
+  "120x0.25mm_at_8ml_s": {
+   "hole_drop_Pa": 2315.2165759743907,
+   "surface_tension_Pa": 960.0,
+   "jet_m_s": 1.3581221810508404
+  }
+ },
+ "rim": {
+  "outer_4mm_share_of_area_pct": 25.480312659799832,
+  "screen_55mm_leaves_uncovered_pct": 11.60786032580905
+ },
+ "training": {
+  "shots": 640,
+  "coffee_kg": 11.52,
+  "days_at_40": 16
+ }
+}
