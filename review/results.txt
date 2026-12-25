@@ -1,0 +1,11 @@
+P3.1 reproduced false restart and timing fault
+gain,policy,taper_start_s,end_s,units,reason
+80,fixed,15.00,21.00,55200,recipe
+80,hold,15.00,27.92,69040,OEM
+80,counter,18.76,26.28,69040,OEM
+100,fixed,15.00,21.00,69000,OEM
+100,hold,15.00,21.00,69000,OEM
+100,counter,15.00,21.00,69000,OEM
+140,fixed,-1.00,13.84,69020,OEM
+140,hold,-1.00,13.84,69020,OEM
+140,counter,10.74,15.02,69020,OEM
