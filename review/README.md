@@ -6,7 +6,15 @@ Decision proposal D23–D29. Supersedes no hardware release. Parent 6291ef8. One
 
 Reproduce the shape of pump requests through an authorized brew, with a controllable declining finish that survives ordinary variation in how quickly the machine reaches its programmed endpoint. Preserve the stock dial, temperature control, pre-infusion, steam, hot water, timeout, stop and relief. No cloud, phone dependency during extraction, remote start, scale or additional wet components. A timer alone cannot tell whether the extraction reached the finish.
 
-At the pump outlet, pump flow splits into puck flow, bypass and changing stored volume. Coffee retains some water. Even a perfect upstream water counter therefore cannot identify pressure or cup yield. Hydraulic resistance varies during extraction. The dual-wall basket adds another restriction. Keep basket type fixed per calibration and log dose, grind, time to first drops and taste. Use a single-wall basket only as a separate experiment after fit and grinder capability are known.
+At the pump outlet, pump flow splits into puck flow, bypass and changing stored volume. Coffee retains some water. Even a perfect upstream water counter therefore cannot identify pressure or cup yield. Hydraulic resistance varies during extraction. The owner already uses a single-wall basket in a bottomless portafilter. Keep this assembly for every baseline and comparison. Basket dose capacity is unspecified. The supplied dual-wall basket is outside the project.
+
+### D30 | Pressure and observation correction
+
+Do not target 15 bar or infer operating pressure from a pump rating. The puck is the primary variable restriction. A bottomless holder exposes the basket underside for observation without setting a pressure ceiling. See [pressure and flow](https://www.baristahustle.com/lesson/ae-6-06-pressure-flow-and-solubility/) and [OPV behavior](https://www.espresso.co.nz/frequently-asked-questions/what-is-an-espresso-machine-opv-over-pressure-valve/).
+
+Move temporary professional dynamic brew-pressure characterization ahead of active profiling. Record measurement location, instrument accuracy, brew conditions and observed range. Verify the existing relief arrangement before selecting any OPV. No assumed 9 bar or 15 bar limit. A hard ceiling requires verified hydraulic regulation. Reduced cycle density alone cannot certify one.
+
+Use optional phone video of the basket underside synchronized to dial start. Compare first drops, uneven onset, persistent bare areas and side jets alongside taste at matched coffee, grind, dose and preparation. Visual symptoms are diagnostic clues only. Do not assign numerical pressure or extraction quality from stream shape.
 
 ## Evidence and transfer limits
 
@@ -17,7 +25,7 @@ At the pump outlet, pump flow splits into puck flow, bypass and changing stored 
 
 ## D24 | Use the factory endpoint
 
-First observe unmodified shots. If an isolated read-only water count exists, log total at handover H and at stock stop S separately for each dial setting. Estimate S from previous repeatable shots, never from the future stop of the current shot. Invalidate calibration after reprogramming, basket or plumbing changes. Reject missing mode, inconsistent endpoint, S ≤ H, stale pulses and implausible rate. Never load, emulate or replace factory pulses.
+First observe factory-drive shots with the existing single-wall setup. If an isolated read-only water count exists, log total at handover H and at stock stop S separately for each dial setting. Estimate S from previous repeatable shots, never from the future stop of the current shot. Invalidate calibration after reprogramming, basket or plumbing changes. Reject missing mode, inconsistent endpoint, S ≤ H, stale pulses and implausible rate. Never load, emulate or replace factory pulses.
 
 For a valid shot calculate progress = clamp((count − H)/(estimated S − H), 0, 1). Track the high-water mark to prevent backward transitions. Store a short post-handover wetting segment, main drive and taper as bounded knots in progress. Interpolate requests, distribute whole eligible cycles with an accumulator. Keep elapsed time and minimum flow requirements as independent limits. Allow a recipe only if the smallest segment spans at least ten counter increments and measured endpoint uncertainty is smaller than half that segment. These are proposed screening rules. Avoid direct fast regulation on sparse pulses. No zero stage, forced catch-up, automatic new shot or hidden probe. Reaching predicted 100% cannot authorize pumping. Stock stop takes precedence at every instant. Tail continuation only within validated limits. Physical fault and handback strategy requires review before any active output.
 
@@ -53,7 +61,7 @@ The experiment compares the exact default engine, a bounded timed tail and ideal
 
 ## D29 | Decision experiment before spending
 
-1. Confirm actual basket, seal, firmware behavior and dial modes. Record five stock brews per intended setting at controlled dose and grind, then vary grind within normal use. Record pre-infusion, first drop, stop and sensory notes. No appliance opening by owner.
+1. Use the owner’s single-wall and bottomless setup. Check seal, firmware behavior and dial modes. Record five factory-drive brews per intended setting at controlled dose and grind, then vary grind within normal use. Record pre-infusion, first drop, stop and sensory notes. No appliance opening by owner.
 2. Technician records synchronized isolated observations on a donor or professionally serviced unit. Verify sensor existence and position, endpoint scatter, minimum tolerated delivery, factory timing and whether modulation corrupts recognition. Check temperature change and relief with temporary service instrumentation. No purchase of a permanent pressure sensor.
 3. Replay held-out traces including interruptions, packet loss, delayed events and non-brew modes. Reject any unauthorized requests. Compare fraction of shots reaching taper, spread of the measured progress at taper and duration against the timed fallback. Keep the extra channel only if it resolves missed tapers or materially reduces scatter within budget.
 4. Require independent qualified electrical review, mechanical fit, fault testing and stock restoration evidence before any installation. Confirm results in matched blind tasting before spending on packaging. No claims of improved taste, pressure control or hardware compatibility from simulation.
