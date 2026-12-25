@@ -113,7 +113,7 @@ Cheapest first step: C can be tried by hand on a manual lever press with a stirr
 
 ## 9. Is this the best possible?
 
-Not proven, and I would not claim it. Borrowed: motor piston, inline trim heater, thermocoil steam, air-assisted wand, phone app. Possibly new, not found in a limited search: the self-squeezing plate for espresso, stir-and-press at espresso strength, and a needle that ends on the grind correction. A patent search is still needed for all three.
+Not proven, and I would not claim it. Borrowed: motor piston, inline trim heater, thermocoil steam, air-assisted wand, phone app. Possibly new, not found in a limited search: stir-and-press at espresso strength, and a needle that ends on the grind correction. **Corrected after C3.0:** the self-squeezing plate is not new, see pending application [CN120529852A](https://patents.google.com/patent/CN120529852A/en).
 
 **Patent warning, new.** [US 12,042,087](https://patents.google.com/patent/US12042087B2/en) (Sanremo, listed as active) claims, in short: setting the water amount from target weight, dose and extraction percent, setting average flow from that and the shot time, then changing the flow as puck permeability changes. That is close to our in-shot loop. Related: US 11,006,779 and US 11,839,326. [US 10,758,076](https://patents.google.com/patent/US10758076B2/en) concerns coffee compression in bean-to-cup units and its claims were not read. An attorney should see these before any product work.
 

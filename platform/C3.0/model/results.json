@@ -1,0 +1,171 @@
+{
+ "plate": {
+  "rod_thrust_9bar_N": 70.68583470577035,
+  "torque_tamp_200N": 0.1818913635335947,
+  "squeeze_1p5bar_N": 403.17432970303764,
+  "torque_squeeze_at_9bar_Nm": 0.43095535714285715,
+  "rpm_for_5mm_s": 150.0,
+  "um_per_full_step": 10.0,
+  "lug_load_9bar_plus_squeeze_N": 2822.2203079212636,
+  "bed_mm_18g": 13.951781116975264,
+  "bed_mm_per_g": 0.7750989509430704
+ },
+ "camera": {
+  "sight_line_x_at_basket_mm": 40.3,
+  "basket_radius_mm": 35.0,
+  "angle_off_vertical_deg": 17.223436191131462
+ },
+ "errors": {
+  "dose_g": 0.35,
+  "cup_g": 0.3411509929635263,
+  "yield_pts_with_refractometer_and_scale": 0.47660838804573674,
+  "yield_pts_with_refractometer_dose_guessed_1p5g": 1.8061622912192088
+ },
+ "which_cause": {
+  "shot time only": {
+   "right_cause_pct": 68.58999999999999,
+   "per_cause_pct": {
+    "good shot": 76.0,
+    "dose low": 52.0,
+    "grind too coarse": 81.0,
+    "grind too fine": 97.0,
+    "poor prep": 37.0
+   },
+   "low_dose_called_coarse_pct": 2.642301518706013
+  },
+  "C2.0: pressure and piston": {
+   "right_cause_pct": 89.66499999999999,
+   "per_cause_pct": {
+    "good shot": 82.0,
+    "dose low": 80.0,
+    "grind too coarse": 93.0,
+    "grind too fine": 98.0,
+    "poor prep": 95.0
+   },
+   "low_dose_called_coarse_pct": 4.008992131884601
+  },
+  "plus dose scale": {
+   "right_cause_pct": 97.28750000000001,
+   "per_cause_pct": {
+    "good shot": 95.0,
+    "dose low": 100.0,
+    "grind too coarse": 98.0,
+    "grind too fine": 99.0,
+    "poor prep": 95.0
+   },
+   "low_dose_called_coarse_pct": 0.012254901960784314
+  },
+  "plus camera": {
+   "right_cause_pct": 97.7025,
+   "per_cause_pct": {
+    "good shot": 96.0,
+    "dose low": 100.0,
+    "grind too coarse": 98.0,
+    "grind too fine": 98.0,
+    "poor prep": 97.0
+   },
+   "low_dose_called_coarse_pct": 0.012545477355413375
+  }
+ },
+ "good_shots_pct_by_attempt": {
+  "ordinary": [
+   23.0,
+   34.0,
+   38.0,
+   38.0,
+   38.0,
+   39.0,
+   39.0,
+   38.0,
+   39.0,
+   38.0
+  ],
+  "no_scale": [
+   24.0,
+   47.0,
+   58.0,
+   66.0,
+   71.0,
+   74.0,
+   76.0,
+   77.0,
+   78.0,
+   79.0
+  ],
+  "measured_no_taste": [
+   27.0,
+   41.0,
+   42.0,
+   43.0,
+   43.0,
+   43.0,
+   42.0,
+   43.0,
+   42.0,
+   43.0
+  ],
+  "measured": [
+   27.0,
+   51.0,
+   64.0,
+   72.0,
+   78.0,
+   81.0,
+   83.0,
+   85.0,
+   86.0,
+   86.0
+  ]
+ },
+ "shot10_if_taste_answers_are_twice_as_unreliable": {
+  "no_scale": 74.0,
+  "measured_no_taste": 42.0,
+  "measured": 81.0
+ },
+ "examples": {
+  "good": {
+   "pressure_bar": 4.435623103968847,
+   "flow_g_s": 1.6,
+   "total_s": 32.5
+  },
+  "coarse_k1.8": {
+   "pressure_bar": 1.7507386733841255,
+   "flow_g_s": 1.6,
+   "total_s": 32.5
+  },
+  "fine_k0.6": {
+   "pressure_bar": 9.0,
+   "flow_g_s": 1.135546875,
+   "total_s": 41.702786377708975
+  },
+  "channel_before": {
+   "pressure_bar": 4.435623103968847,
+   "flow_g_s": 1.6,
+   "total_s": 32.5
+  },
+  "channel_after_k1.5": {
+   "pressure_bar": 2.234431419078398,
+   "flow_g_s": 1.6,
+   "total_s": 32.5
+  },
+  "dose_15g_if_brewed": {
+   "pressure_bar": 3.1320188259516457,
+   "flow_g_s": 1.6,
+   "total_s": 32.5
+  }
+ },
+ "added_cost_eur_estimate": {
+  "scale": [
+   5,
+   7
+  ],
+  "camera_leds_window": [
+   8,
+   11
+  ],
+  "plate_drive": [
+   25,
+   35
+  ]
+ }
+}
