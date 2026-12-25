@@ -7,7 +7,7 @@ W, D, H, CX, CY = (-72, 135), (0, 345), 335, 32, 95                             
 B = lambda x0, y0, z0, x1, y1, z1: ("box", x0, y0, z0, x1, y1, z1)
 C = lambda x, y, z0, z1, d: ("cyl", x, y, z0, z1, d)                                        # upright cylinder
 P = {  # name: (shape, group, mass kg, note)
- "water tank":            (B(-70, 348, 110, 133, 428, 325), "water", 0.70, "hangs on the back, lifts 15 mm off a self-closing valve"),
+ "water tank":            (B(-70, 348, 110, 133, 428, 325), "water", 0.70, "hangs on the back, lifts straight up off a self-closing valve"),
  "piston belt housing":   (B(-68, 204, 34, -8, 330, 60), "piston", 0.35, "2:1 toothed belt"),
  "piston motor":          (B(-66.5, 272, 62, -9.5, 329, 138), "piston", 1.1, "NEMA 23 frame, stands beside the cylinder, not under it"),
  "piston screw housing":  (C(-38, 235, 60, 195, 56), "piston", 0.75, "ball screw 5 mm lead, nut and hollow rod, weep hole above the bearing"),

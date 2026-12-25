@@ -12,7 +12,7 @@ Tags: **C** calculated, **A** assumption, **E** my estimate.
 |Depth|345 mm|**428 mm** with the tank, without the handle|
 |Height|335 mm|335 mm|
 
-**C48** replaces C46. The tank hangs outside the case and lifts 15 mm off a self-closing valve. Moving it freed 63 mm of width. No internal part had to move.
+**C48** replaces C46. The tank hangs outside the case and lifts straight up off a self-closing valve. Moving it freed 63 mm of width. No internal part had to move.
 
 **New: does the piston still fill itself?** Yes. The tank now sits lower than the cylinder inlet, so the piston must lift the water up to 192 mm. It needs 5.2 kPa of suction out of 98 available (C). The one-way valve must hold its water between shots, otherwise air enters. Added to gate G1: after 24 h standing, the first stroke brings water, not air.
 
@@ -20,7 +20,7 @@ Tags: **C** calculated, **A** assumption, **E** my estimate.
 
 |Problem|Answer|
 |---|---|
-|Under a wall cabinet there is about 115 mm above the machine, and the tank is 215 mm tall. It cannot be lifted straight out|**New: lift 15 mm, then slide it sideways.** Needs about 200 mm free on one side. Otherwise pull the machine forward|
+|Under a wall cabinet there is no height to lift the tank out|**Accepted.** Pull the machine forward, then lift the tank straight up along two rails, as on many compact machines. Keeps the machine narrow and the mechanism simple|
 |You cannot see the water level from the front|**New: low water sensor.** The light warns, and the phone says how many drinks are left|
 |The tank covers the back vents|Vents move to the sides and below the tank, where the mains cable also leaves|
 |Warm water next to the steam block goes stale faster|Air gap and insulation. Water temperature after 2 h of use to be measured, target under 30 °C (A)|
@@ -28,4 +28,4 @@ Tags: **C** calculated, **A** assumption, **E** my estimate.
 
 About 197 N of downward push on the handle is needed to tip the machine with an empty tank (C). A full tank makes it steadier.
 
-Open: water filter in the tank, whether 200 mm at the side is acceptable in small kitchens.
+Open: water filter in the tank. Feet that grip while the handle is locked in, yet let about 17 kg slide forward.

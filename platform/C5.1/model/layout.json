@@ -106,7 +106,7 @@
    ],
    "group": "water",
    "kg": 0.7,
-   "note": "hangs on the back, lifts 15 mm off a self-closing valve"
+   "note": "hangs on the back, lifts straight up off a self-closing valve"
   },
   "piston belt housing": {
    "shape": "box",
