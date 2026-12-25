@@ -44,7 +44,7 @@ Current good machines do 3 and 4 well. Job 1 is left to the user and the basket.
 
 Paper works because water can run sideways through it to the nearest open hole. A fine steel weave bonded on a coarser one does the same job and lasts. It needs a sideways permeability of at least 7.5 × 10⁻¹³ m² at 0.5 mm thickness (C).
 
-**Strength of the floor.** Full pressure on it is about 2.4 kN at 9 bar. My first version, a flat 0.8 mm grid, fails clearly: safety factor 0.04 in the 3D model (pessimistic, since it ignores stretching), and even 5 mm of flat grid gave only about 1.3. **New:** a 1.5 mm grid on ribs 12 mm deep and 10 mm apart gives about 3.4 by hand (C, `python3 model/floor.py --check`). To be confirmed in the 3D model. Cost: about 12 mm less room above the cup, and more surface to clean.
+**Strength of the floor.** Full pressure on it is about 2.4 kN at 9 bar. My first version, a flat 0.8 mm grid, fails clearly: safety factor 0.04 in the 3D model (pessimistic, since it ignores stretching), and even 5 mm of flat grid gave only about 1.3. **New:** a 1.5 mm grid on ribs 12 mm deep and 10 mm apart gave about 3.4 by hand (C, `python3 model/floor.py --check`), but only 2.7 in the finer 3D check. **Chosen: ribs 15 mm deep in the middle, 11 mm at the wall, plus one cross rib so coffee can run to the centre: safety factor 3.6** at 9 bar (C, one steady load; the tab in the model shows 4.2 from a rougher mesh). Cost: 12 mm less room, now 60 mm from basket to cup rim, and more surface to clean. Not tested: repeated loading, brazed joints, clogging, whether it drips in one place.
 
 **For an 18 g shot:** cup extraction 21.6 → 23.7 % and rim 15.9 → 21.2 % (C). Or the same coffee in the cup from about 16.4 g instead of 18 g.
 
@@ -99,7 +99,9 @@ Air matters twice: it squeezes like a spring, so pressure arrives late (1 ml: ab
 
 **How it leaves.** The cylinder stands upright with its outlet at the top, so air goes out before water. **New:** the flat roof becomes a shallow cone with a matching piston crown, so no bubble can hide in a corner. Air passes through the top of the hot can to the group and out through the drain valve into the tray, not through the coffee.
 
-**Known weak point.** In the first 3D version the one-way valve chamber sits 2.5 mm above its outlet and can hold 0.15–0.2 ml, just under the limit the machine can notice. The bores are being changed so the outlet is the highest point.
+**Air pocket fixed.** In the first 3D version the one-way valve chamber sat above its outlet and could hold 0.17 ml, just under what the machine can notice. The chamber is now lower and the bores rise about 3.5° to the outlet; no trapped volume is left in the block (C). **Still a high point:** the pipe from the cylinder drops 67 mm to the hot can. A purge at 8 ml/s runs at about 0.6 m/s there, which should carry bubbles down (A, part of G15).
+
+**New problem.** Sloped bores cannot be drilled straight from outside, so the block needs plugged cross-drillings, two halves or a casting. One wall is only about 1.7 mm and has not been tested at 9 bar. This affects cost.
 
 **How the machine knows.** It closes the outlet and squeezes gently to 3 bar. Water hardly gives; air does.
 
