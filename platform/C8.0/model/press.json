@@ -1,0 +1,820 @@
+{
+ "normal days": {
+  "best rival: adapts flow, paper": {
+   "same_cup_pct": 81.11500000000001,
+   "extraction_pct": 24.577312539685327,
+   "uneven_points": 2.012873705250738,
+   "worst_tenth_uneven": 2.7650846235571174,
+   "between_5_and_9_bar_pct": 49.07,
+   "water_bar_10_50_90": [
+    1.797902973644823,
+    4.85435495999475,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes nothing": {
+   "same_cup_pct": 81.21000000000001,
+   "extraction_pct": 24.593507146196142,
+   "uneven_points": 2.0155587616671227,
+   "worst_tenth_uneven": 2.76818707608221,
+   "between_5_and_9_bar_pct": 74.855,
+   "water_bar_10_50_90": [
+    3.8545596080980946,
+    7.754976095175046,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    2.000000000000001
+   ]
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 81.77499999999999,
+   "extraction_pct": 24.63572231711892,
+   "uneven_points": 1.974578258184676,
+   "worst_tenth_uneven": 2.654827122073522,
+   "between_5_and_9_bar_pct": 74.28,
+   "water_bar_10_50_90": [
+    3.7793106987788936,
+    7.731541799130831,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    1.9000000000000008
+   ]
+  },
+  "press closes half": {
+   "same_cup_pct": 81.77,
+   "extraction_pct": 24.662541155430542,
+   "uneven_points": 1.9457185499957326,
+   "worst_tenth_uneven": 2.593156231570821,
+   "between_5_and_9_bar_pct": 73.56,
+   "water_bar_10_50_90": [
+    3.7078695816592533,
+    7.700000000000033,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    1.8000000000000007
+   ]
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 81.66,
+   "extraction_pct": 24.679726050485087,
+   "uneven_points": 1.9251679848716923,
+   "worst_tenth_uneven": 2.570032667253225,
+   "between_5_and_9_bar_pct": 72.75,
+   "water_bar_10_50_90": [
+    3.6378279028569698,
+    7.6999999999999975,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    1.8000000000000007
+   ]
+  }
+ },
+ "ground far too coarse": {
+  "best rival: adapts flow, paper": {
+   "same_cup_pct": 52.135,
+   "extraction_pct": 23.337465953023365,
+   "uneven_points": 1.817128290645601,
+   "worst_tenth_uneven": 2.5297366192279496,
+   "between_5_and_9_bar_pct": 0.105,
+   "water_bar_10_50_90": [
+    0.5985882122817658,
+    0.8747218749692636,
+    1.4141128664856628
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes nothing": {
+   "same_cup_pct": 54.510000000000005,
+   "extraction_pct": 23.38262549020725,
+   "uneven_points": 1.8247968924373295,
+   "worst_tenth_uneven": 2.5383527172928058,
+   "between_5_and_9_bar_pct": 54.535,
+   "water_bar_10_50_90": [
+    3.7833285650133224,
+    5.205706952474872,
+    6.899999999999997
+   ],
+   "press_bar_10_50_90": [
+    2.4000000000000012,
+    3.400000000000002,
+    4.100000000000003
+   ]
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 62.365,
+   "extraction_pct": 23.524180658357857,
+   "uneven_points": 1.6877065519970724,
+   "worst_tenth_uneven": 2.182035791944184,
+   "between_5_and_9_bar_pct": 55.584999999999994,
+   "water_bar_10_50_90": [
+    3.823886726868807,
+    5.250561519881621,
+    6.899999999999997
+   ],
+   "press_bar_10_50_90": [
+    2.4000000000000012,
+    3.300000000000002,
+    4.000000000000003
+   ]
+  },
+  "press closes half": {
+   "same_cup_pct": 67.80000000000001,
+   "extraction_pct": 23.615590779544814,
+   "uneven_points": 1.589395253253191,
+   "worst_tenth_uneven": 1.9313796299320978,
+   "between_5_and_9_bar_pct": 56.169999999999995,
+   "water_bar_10_50_90": [
+    3.8468175698630422,
+    5.271453182804386,
+    6.9999999999999964
+   ],
+   "press_bar_10_50_90": [
+    2.4000000000000012,
+    3.300000000000002,
+    4.000000000000003
+   ]
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 70.525,
+   "extraction_pct": 23.66898173192782,
+   "uneven_points": 1.5216097689123729,
+   "worst_tenth_uneven": 1.7536998757182705,
+   "between_5_and_9_bar_pct": 56.705000000000005,
+   "water_bar_10_50_90": [
+    3.859589939471834,
+    5.298591477042981,
+    6.9999999999999964
+   ],
+   "press_bar_10_50_90": [
+    2.4000000000000012,
+    3.200000000000002,
+    3.9000000000000026
+   ]
+  }
+ },
+ "ground too fine": {
+  "best rival: adapts flow, paper": {
+   "same_cup_pct": 18.529999999999998,
+   "extraction_pct": 26.75716327420727,
+   "uneven_points": 2.2398084692361877,
+   "worst_tenth_uneven": 3.026874247296681,
+   "between_5_and_9_bar_pct": 96.46000000000001,
+   "water_bar_10_50_90": [
+    8.999999999999979,
+    9.0,
+    9.000000000000021
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes nothing": {
+   "same_cup_pct": 18.535,
+   "extraction_pct": 26.75792148131813,
+   "uneven_points": 2.239950389445113,
+   "worst_tenth_uneven": 3.0278605302980908,
+   "between_5_and_9_bar_pct": 97.515,
+   "water_bar_10_50_90": [
+    8.999999999999979,
+    9.0,
+    9.000000000000021
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 18.55,
+   "extraction_pct": 26.759766024768982,
+   "uneven_points": 2.2380454631749864,
+   "worst_tenth_uneven": 3.0226350520153717,
+   "between_5_and_9_bar_pct": 97.385,
+   "water_bar_10_50_90": [
+    8.999999999999979,
+    9.0,
+    9.000000000000021
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes half": {
+   "same_cup_pct": 18.55,
+   "extraction_pct": 26.760697787431873,
+   "uneven_points": 2.236951657476149,
+   "worst_tenth_uneven": 3.0202651323016907,
+   "between_5_and_9_bar_pct": 97.28,
+   "water_bar_10_50_90": [
+    8.999999999999979,
+    9.0,
+    9.000000000000021
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 18.54,
+   "extraction_pct": 26.76130241364669,
+   "uneven_points": 2.2362052680730238,
+   "worst_tenth_uneven": 3.0202651323016907,
+   "between_5_and_9_bar_pct": 97.235,
+   "water_bar_10_50_90": [
+    8.999999999999979,
+    9.0,
+    9.000000000000021
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "a crack opens in every shot": {
+  "best rival: adapts flow, paper": {
+   "same_cup_pct": 63.405,
+   "extraction_pct": 23.854903066031234,
+   "uneven_points": 2.7655903330915024,
+   "worst_tenth_uneven": 3.6029802961539663,
+   "between_5_and_9_bar_pct": 43.79,
+   "water_bar_10_50_90": [
+    1.4899268538102692,
+    4.135552904201441,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "press closes nothing": {
+   "same_cup_pct": 64.75,
+   "extraction_pct": 23.87318801370493,
+   "uneven_points": 2.7693494470408333,
+   "worst_tenth_uneven": 3.6145432252979495,
+   "between_5_and_9_bar_pct": 73.75,
+   "water_bar_10_50_90": [
+    3.8740412904622743,
+    7.199999999999997,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    2.300000000000001
+   ]
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 86.8,
+   "extraction_pct": 24.36191731906961,
+   "uneven_points": 2.3507361169336445,
+   "worst_tenth_uneven": 2.968282534268669,
+   "between_5_and_9_bar_pct": 72.74000000000001,
+   "water_bar_10_50_90": [
+    3.7536499148693148,
+    7.242798093177413,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    2.200000000000001
+   ]
+  },
+  "press closes half": {
+   "same_cup_pct": 84.41,
+   "extraction_pct": 24.624739506541232,
+   "uneven_points": 2.0915812794491684,
+   "worst_tenth_uneven": 2.6396236865961247,
+   "between_5_and_9_bar_pct": 72.005,
+   "water_bar_10_50_90": [
+    3.655525219605383,
+    7.257349092809378,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    2.000000000000001
+   ]
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 81.22500000000001,
+   "extraction_pct": 24.766568064393795,
+   "uneven_points": 1.9337973141808245,
+   "worst_tenth_uneven": 2.4626697317377992,
+   "between_5_and_9_bar_pct": 71.045,
+   "water_bar_10_50_90": [
+    3.5453807680655762,
+    7.199999999999978,
+    9.0
+   ],
+   "press_bar_10_50_90": [
+    0.0,
+    0.0,
+    1.9000000000000008
+   ]
+  }
+ },
+ "authority": {
+  "0 bar press": {
+   "flow_at_6_bar_g_s": 1.78125,
+   "force_N": 0.0
+  },
+  "1 bar press": {
+   "flow_at_6_bar_g_s": 1.284259259259259,
+   "force_N": 264.2079421669016
+  },
+  "2 bar press": {
+   "flow_at_6_bar_g_s": 0.8928240740740742,
+   "force_N": 528.4158843338032
+  },
+  "3 bar press": {
+   "flow_at_6_bar_g_s": 0.59375,
+   "force_N": 792.6238265007048
+  },
+  "4 bar press": {
+   "flow_at_6_bar_g_s": 0.3738425925925928,
+   "force_N": 1056.8317686676064
+  },
+  "5 bar press": {
+   "flow_at_6_bar_g_s": 0.2199074074074073,
+   "force_N": 1321.039710834508
+  }
+ },
+ "gusher": {
+  "flow_at_6_bar_without": 5.343749999999999,
+  "press_needed_bar": 3.25
+ },
+ "grind_error": [
+  {
+   "error": -0.8,
+   "rival": {
+    "same_cup_pct": 57.49999999999999,
+    "extraction_pct": 23.349421451118207,
+    "uneven_points": 1.8820653117027737,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 0.882835984080452
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 0.695,
+    "extraction_pct": 22.254745119846323,
+    "uneven_points": 1.6851338650622092,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 0.5390354374190451
+   },
+   "press closes nothing": {
+    "same_cup_pct": 0.985,
+    "extraction_pct": 22.291395354111962,
+    "uneven_points": 1.691712577149311,
+    "between_5_and_9_bar_pct": 39.839999999999996,
+    "press_median": 4.3000000000000025,
+    "water_median": 4.513457744914792
+   },
+   "press closes half": {
+    "same_cup_pct": 0.125,
+    "extraction_pct": 22.544283623928443,
+    "uneven_points": 1.4221423966452282,
+    "between_5_and_9_bar_pct": 41.48,
+    "press_median": 4.200000000000003,
+    "water_median": 4.583180460427029
+   }
+  },
+  {
+   "error": -0.6000000000000001,
+   "rival": {
+    "same_cup_pct": 87.445,
+    "extraction_pct": 23.80861778627787,
+    "uneven_points": 1.962687908159331,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 1.1144601428750753
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 28.249999999999996,
+    "extraction_pct": 22.706372203633148,
+    "uneven_points": 1.766380334226365,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 0.6692690389068483
+   },
+   "press closes nothing": {
+    "same_cup_pct": 30.099999999999998,
+    "extraction_pct": 22.74777167290222,
+    "uneven_points": 1.773824211973038,
+    "between_5_and_9_bar_pct": 44.945,
+    "press_median": 3.9000000000000026,
+    "water_median": 4.7695932057484685
+   },
+   "press closes half": {
+    "same_cup_pct": 19.265,
+    "extraction_pct": 23.010128717632302,
+    "uneven_points": 1.5005208240950378,
+    "between_5_and_9_bar_pct": 46.294999999999995,
+    "press_median": 3.8000000000000025,
+    "water_median": 4.830378268517689
+   }
+  },
+  {
+   "error": -0.40000000000000013,
+   "rival": {
+    "same_cup_pct": 97.75500000000001,
+    "extraction_pct": 23.997288611079608,
+    "uneven_points": 1.9958429089736127,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 1.6265585586170255
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 72.05,
+    "extraction_pct": 23.214416831881472,
+    "uneven_points": 1.8577857644865405,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 0.8346875566305472
+   },
+   "press closes nothing": {
+    "same_cup_pct": 73.22999999999999,
+    "extraction_pct": 23.258939119811178,
+    "uneven_points": 1.8658078254553403,
+    "between_5_and_9_bar_pct": 49.46,
+    "press_median": 3.400000000000002,
+    "water_median": 4.9791380954673095
+   },
+   "press closes half": {
+    "same_cup_pct": 90.47,
+    "extraction_pct": 23.531124075087845,
+    "uneven_points": 1.588099599384805,
+    "between_5_and_9_bar_pct": 50.425,
+    "press_median": 3.400000000000002,
+    "water_median": 5.018922588309119
+   }
+  },
+  {
+   "error": -0.20000000000000018,
+   "rival": {
+    "same_cup_pct": 99.125,
+    "extraction_pct": 24.054042419989873,
+    "uneven_points": 2.00562481995396,
+    "between_5_and_9_bar_pct": 2.91,
+    "press_median": 0.0,
+    "water_median": 2.6196622347696676
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 94.525,
+    "extraction_pct": 23.718920957049985,
+    "uneven_points": 1.9473427081223835,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 1.047862060898115
+   },
+   "press closes nothing": {
+    "same_cup_pct": 94.795,
+    "extraction_pct": 23.755973701727378,
+    "uneven_points": 1.9534706472503545,
+    "between_5_and_9_bar_pct": 53.94,
+    "press_median": 3.0000000000000018,
+    "water_median": 5.1511986314158955
+   },
+   "press closes half": {
+    "same_cup_pct": 99.95,
+    "extraction_pct": 24.036019551843406,
+    "uneven_points": 1.6727288501357278,
+    "between_5_and_9_bar_pct": 55.04,
+    "press_median": 2.9000000000000017,
+    "water_median": 5.187335812793099
+   }
+  },
+  {
+   "error": -2.220446049250313e-16,
+   "rival": {
+    "same_cup_pct": 98.82,
+    "extraction_pct": 24.196368997794274,
+    "uneven_points": 2.025289075826007,
+    "between_5_and_9_bar_pct": 51.07000000000001,
+    "press_median": 0.0,
+    "water_median": 5.076943826088365
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 99.62,
+    "extraction_pct": 23.970248773496795,
+    "uneven_points": 1.990920664338803,
+    "between_5_and_9_bar_pct": 0.0,
+    "press_median": 0.0,
+    "water_median": 1.4588604322257261
+   },
+   "press closes nothing": {
+    "same_cup_pct": 99.445,
+    "extraction_pct": 24.001600494629965,
+    "uneven_points": 1.9959598973897985,
+    "between_5_and_9_bar_pct": 60.394999999999996,
+    "press_median": 2.300000000000001,
+    "water_median": 5.340357750069079
+   },
+   "press closes half": {
+    "same_cup_pct": 99.88,
+    "extraction_pct": 24.26250082137574,
+    "uneven_points": 1.734555071342791,
+    "between_5_and_9_bar_pct": 60.915,
+    "press_median": 2.300000000000001,
+    "water_median": 5.346897603665511
+   }
+  },
+  {
+   "error": 0.19999999999999973,
+   "rival": {
+    "same_cup_pct": 61.529999999999994,
+    "extraction_pct": 24.944951297957566,
+    "uneven_points": 2.132537047799554,
+    "between_5_and_9_bar_pct": 93.84,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 99.88,
+    "extraction_pct": 24.04221897466845,
+    "uneven_points": 2.0037479224439982,
+    "between_5_and_9_bar_pct": 0.755,
+    "press_median": 0.0,
+    "water_median": 2.3060146906727215
+   },
+   "press closes nothing": {
+    "same_cup_pct": 99.68,
+    "extraction_pct": 24.064647701326486,
+    "uneven_points": 2.0074409711815746,
+    "between_5_and_9_bar_pct": 56.940000000000005,
+    "press_median": 1.4000000000000004,
+    "water_median": 5.262439185426499
+   },
+   "press closes half": {
+    "same_cup_pct": 99.67,
+    "extraction_pct": 24.273135485558566,
+    "uneven_points": 1.7963619609452048,
+    "between_5_and_9_bar_pct": 57.265,
+    "press_median": 1.4000000000000004,
+    "water_median": 5.263553055072226
+   }
+  },
+  {
+   "error": 0.3999999999999997,
+   "rival": {
+    "same_cup_pct": 15.275,
+    "extraction_pct": 26.095246460155348,
+    "uneven_points": 2.2773688564618837,
+    "between_5_and_9_bar_pct": 99.945,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 98.985,
+    "extraction_pct": 24.127836811566773,
+    "uneven_points": 2.0159931714681023,
+    "between_5_and_9_bar_pct": 34.315,
+    "press_median": 0.0,
+    "water_median": 4.127022832351913
+   },
+   "press closes nothing": {
+    "same_cup_pct": 98.97500000000001,
+    "extraction_pct": 24.135939567532734,
+    "uneven_points": 2.0174604288204168,
+    "between_5_and_9_bar_pct": 52.059999999999995,
+    "press_median": 0.0,
+    "water_median": 5.102151843265112
+   },
+   "press closes half": {
+    "same_cup_pct": 99.55000000000001,
+    "extraction_pct": 24.24209250803616,
+    "uneven_points": 1.908857905998344,
+    "between_5_and_9_bar_pct": 48.809999999999995,
+    "press_median": 0.0,
+    "water_median": 4.930804349799628
+   }
+  },
+  {
+   "error": 0.5999999999999996,
+   "rival": {
+    "same_cup_pct": 1.09,
+    "extraction_pct": 27.341684121475403,
+    "uneven_points": 2.3907471254460035,
+    "between_5_and_9_bar_pct": 100.0,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 61.29,
+    "extraction_pct": 24.68797323252645,
+    "uneven_points": 2.095129665083096,
+    "between_5_and_9_bar_pct": 87.605,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "press closes nothing": {
+    "same_cup_pct": 62.46000000000001,
+    "extraction_pct": 24.688883577732412,
+    "uneven_points": 2.095318411325221,
+    "between_5_and_9_bar_pct": 88.79,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "press closes half": {
+    "same_cup_pct": 70.455,
+    "extraction_pct": 24.74902668660888,
+    "uneven_points": 2.0345171461077,
+    "between_5_and_9_bar_pct": 88.07000000000001,
+    "press_median": 0.0,
+    "water_median": 9.0
+   }
+  },
+  {
+   "error": 0.7999999999999996,
+   "rival": {
+    "same_cup_pct": 0.005,
+    "extraction_pct": 28.437996199837507,
+    "uneven_points": 2.405365370925543,
+    "between_5_and_9_bar_pct": 100.0,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "rival, coarser too": {
+    "same_cup_pct": 14.32,
+    "extraction_pct": 25.805493713437908,
+    "uneven_points": 2.24593059410558,
+    "between_5_and_9_bar_pct": 99.75500000000001,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "press closes nothing": {
+    "same_cup_pct": 14.835,
+    "extraction_pct": 25.805493713437908,
+    "uneven_points": 2.24593059410558,
+    "between_5_and_9_bar_pct": 99.75500000000001,
+    "press_median": 0.0,
+    "water_median": 9.0
+   },
+   "press closes half": {
+    "same_cup_pct": 17.54,
+    "extraction_pct": 25.867493218380066,
+    "uneven_points": 2.184433996690632,
+    "between_5_and_9_bar_pct": 99.75500000000001,
+    "press_median": 0.0,
+    "water_median": 9.0
+   }
+  }
+ ],
+ "month": {
+  "rival": {
+   "same_cup_pct": 81.455,
+   "extraction_pct": 24.52742853689805,
+   "uneven_points": 2.0692733559082828,
+   "between_5_and_9_bar_pct": 49.07,
+   "press_median": 0.0,
+   "water_median": 4.85435495999475
+  },
+  "rival, coarser too": {
+   "same_cup_pct": 94.21000000000001,
+   "extraction_pct": 23.867851234873523,
+   "uneven_points": 1.972333422991594,
+   "between_5_and_9_bar_pct": 4.495,
+   "press_median": 0.0,
+   "water_median": 1.4288851966490268
+  },
+  "press closes nothing": {
+   "same_cup_pct": 94.28999999999999,
+   "extraction_pct": 23.897278610622347,
+   "uneven_points": 1.977225213908909,
+   "between_5_and_9_bar_pct": 56.364999999999995,
+   "press_median": 2.4000000000000012,
+   "water_median": 5.235321075326923
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 96.315,
+   "extraction_pct": 24.042919668873353,
+   "uneven_points": 1.8363925960791436,
+   "between_5_and_9_bar_pct": 56.525000000000006,
+   "press_median": 2.300000000000001,
+   "water_median": 5.243434265141443
+  },
+  "press closes half": {
+   "same_cup_pct": 96.98,
+   "extraction_pct": 24.134995560809394,
+   "uneven_points": 1.7379856285525412,
+   "between_5_and_9_bar_pct": 56.80500000000001,
+   "press_median": 2.300000000000001,
+   "water_median": 5.256684637633932
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 97.13000000000001,
+   "extraction_pct": 24.193047472172918,
+   "uneven_points": 1.6676786897786235,
+   "between_5_and_9_bar_pct": 56.8,
+   "press_median": 2.200000000000001,
+   "water_median": 5.249669702340431
+  }
+ },
+ "crack": {
+  "rival": {
+   "same_cup_pct": 66.36999999999999,
+   "extraction_pct": 23.32368224364678,
+   "uneven_points": 2.5433450992131768,
+   "between_5_and_9_bar_pct": 0.0,
+   "press_median": 0.0,
+   "water_median": 1.6093495737369308
+  },
+  "press closes nothing": {
+   "same_cup_pct": 66.155,
+   "extraction_pct": 23.351689545786495,
+   "uneven_points": 2.548647168565476,
+   "between_5_and_9_bar_pct": 62.07,
+   "press_median": 2.100000000000001,
+   "water_median": 5.388472786750021
+  },
+  "press closes a quarter": {
+   "same_cup_pct": 98.52,
+   "extraction_pct": 23.80100005489136,
+   "uneven_points": 2.133236405470688,
+   "between_5_and_9_bar_pct": 62.434999999999995,
+   "press_median": 2.100000000000001,
+   "water_median": 5.390639258757463
+  },
+  "press closes half": {
+   "same_cup_pct": 99.95,
+   "extraction_pct": 24.07213076916407,
+   "uneven_points": 1.8507010474250878,
+   "between_5_and_9_bar_pct": 62.585,
+   "press_median": 2.100000000000001,
+   "water_median": 5.386057698279178
+  },
+  "press closes three quarters": {
+   "same_cup_pct": 99.945,
+   "extraction_pct": 24.220429505835646,
+   "uneven_points": 1.6702499973958933,
+   "between_5_and_9_bar_pct": 62.365,
+   "press_median": 2.100000000000001,
+   "water_median": 5.393726588057962
+  },
+  "rival, usual grind": {
+   "same_cup_pct": 64.615,
+   "extraction_pct": 23.557259913516504,
+   "uneven_points": 2.584758426696266,
+   "between_5_and_9_bar_pct": 70.405,
+   "press_median": 0.0,
+   "water_median": 6.714620683414877
+  }
+ },
+ "by_hand": {
+  "water_split_10x_spot_of_3pct": {
+   "share_before_pct": 3.0,
+   "share_after_pct": 23.62204724409449
+  },
+  "pressure_drop_when_it_opens_pct": 35.578187949914394,
+  "seconds_to_respond": [
+   0.475574295900423,
+   1.58524765300141
+  ],
+  "strength_below_which_a_hole_closes_kPa_at_3_bar": 50.0
+ },
+ "cushion": {
+  "area_cm2": 24.63008640414398,
+  "fill_ml_for_13_mm": 32.01911232538718,
+  "s_to_fill_at_9_ml_s": 3.557679147265242,
+  "heat_loss_W_3mm": 12.315043202071992,
+  "cooling_C_at_1.6_ml_s": 1.8369694513830535,
+  "handle_force_N": {
+   "9 bar machine": 2377.8714795021147,
+   "10 bar, water plus press": 2642.079421669016
+  }
+ }
+}
